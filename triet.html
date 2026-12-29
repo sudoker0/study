@@ -1,0 +1,1910 @@
+<!DOCTYPE html>
+<html lang="vi" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ôn Thi Triết Học Mác – Lênin | 250 Câu Hỏi Tương Tác</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+          colors: {
+            brand: {
+              50: '#eef2ff', 100: '#e0e7ff', 200: '#c7d2fe', 300: '#a5b4fc',
+              400: '#818cf8', 500: '#6366f1', 600: '#4f46e5', 700: '#4338ca',
+              800: '#3730a3', 900: '#312e81'
+            }
+          }
+        }
+      }
+    };
+  </script>
+  <style>
+    body { font-family: 'Inter', system-ui, -apple-system, sans-serif; }
+    /* 3D Flip Card Styles */
+    .perspective-1000 { perspective: 1200px; }
+    .flip-card-inner {
+      position: relative;
+      width: 100%;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+    }
+    .flip-card-inner.is-flipped { transform: rotateY(180deg); }
+    .flip-face {
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+    .flip-back { transform: rotateY(180deg); }
+    /* Highlight mark */
+    mark {
+      background-color: #fef08a;
+      color: #1e293b;
+      padding: 0 2px;
+      border-radius: 3px;
+    }
+    .dark mark {
+      background-color: #ca8a04;
+      color: #ffffff;
+    }
+    /* Custom subtle scrollbar */
+    ::-webkit-scrollbar { width: 8px; height: 8px; }
+    ::-webkit-scrollbar-track { background: transparent; }
+    ::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+    .dark ::-webkit-scrollbar-thumb { background: #475569; }
+  </style>
+</head>
+<body class="bg-slate-50 text-slate-800 dark:bg-slate-950 dark:text-slate-100 min-h-screen flex flex-col pb-20 md:pb-0 transition-colors duration-200">
+
+  <!-- ==================== STICKY TOP NAVIGATION ==================== -->
+  <header class="sticky top-0 z-40 bg-white/90 dark:bg-slate-900/90 backdrop-blur-md border-b border-slate-200 dark:border-slate-800">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 flex items-center justify-between gap-3">
+      <!-- Brand -->
+      <button onclick="switchTab('dashboard')" class="flex items-center gap-2.5 text-left group focus:outline-none">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-600 to-violet-600 text-white flex items-center justify-center font-extrabold text-sm shadow-sm group-hover:scale-105 transition-transform">
+          MLN
+        </div>
+        <div>
+          <div class="font-bold text-sm sm:text-base leading-tight text-slate-900 dark:text-white">Triết học Mác – Lênin</div>
+          <div class="text-[11px] text-slate-500 dark:text-slate-400 font-medium">250 Câu Trắc Nghiệm &amp; Tự Luận</div>
+        </div>
+      </button>
+
+      <!-- Desktop Nav Tabs -->
+      <nav class="hidden md:flex items-center gap-1 bg-slate-100 dark:bg-slate-800/80 p-1 rounded-xl" id="desktop-nav">
+        <button data-tab="dashboard" onclick="switchTab('dashboard')" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Tổng quan</button>
+        <button data-tab="practice" onclick="switchTab('practice')" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Luyện tập</button>
+        <button data-tab="exam" onclick="switchTab('exam')" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Thi thử</button>
+        <button data-tab="browser" onclick="switchTab('browser')" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Tra cứu &amp; Flashcard</button>
+        <button data-tab="essay" onclick="switchTab('essay')" class="nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all">Tự luận</button>
+      </nav>
+
+      <!-- Action Buttons -->
+      <div class="flex items-center gap-1.5 sm:gap-2">
+        <button onclick="focusQuickSearch()" title="Tìm nhanh (/)" class="flex items-center gap-1.5 px-2.5 py-1.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 text-xs font-medium transition-colors">
+          <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+          <span class="hidden sm:inline">Tìm nhanh</span>
+          <kbd class="hidden sm:inline-block px-1.5 py-0.5 text-[10px] font-semibold bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 rounded">/</kbd>
+        </button>
+
+        <button onclick="toggleTheme()" id="theme-toggle-btn" title="Chuyển chế độ Sáng/Tối" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors">
+          <svg id="icon-sun" class="w-4 h-4 hidden dark:block" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364 6.364l-.707-.707M6.343 6.343l-.707-.707m12.728 0l-.707.707M6.343 17.657l-.707.707M16 12a4 4 0 11-8 0 4 4 0 018 0z"/></svg>
+          <svg id="icon-moon" class="w-4 h-4 block dark:hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z"/></svg>
+        </button>
+
+        <button onclick="openShortcutsModal()" title="Phím tắt (?)" class="p-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-600 dark:text-slate-300 transition-colors font-bold text-xs w-8 h-8 flex items-center justify-center">
+          ?
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- ==================== MAIN CONTENT CONTAINER ==================== -->
+  <main class="flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 py-6">
+    <section id="view-dashboard" class="tab-view"></section>
+    <section id="view-practice" class="tab-view hidden"></section>
+    <section id="view-exam" class="tab-view hidden"></section>
+    <section id="view-browser" class="tab-view hidden"></section>
+    <section id="view-essay" class="tab-view hidden"></section>
+  </main>
+
+  <!-- ==================== MOBILE BOTTOM NAVIGATION ==================== -->
+  <nav class="md:hidden fixed bottom-0 inset-x-0 z-40 bg-white/95 dark:bg-slate-900/95 backdrop-blur-md border-t border-slate-200 dark:border-slate-800 px-2 py-1.5 grid grid-cols-5 gap-1" id="mobile-nav">
+    <button data-tab="dashboard" onclick="switchTab('dashboard')" class="mob-nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+      Tổng quan
+    </button>
+    <button data-tab="practice" onclick="switchTab('practice')" class="mob-nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2m-6 9l2 2 4-4"/></svg>
+      Luyện tập
+    </button>
+    <button data-tab="exam" onclick="switchTab('exam')" class="mob-nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+      Thi thử
+    </button>
+    <button data-tab="browser" onclick="switchTab('browser')" class="mob-nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"/></svg>
+      Tra cứu
+    </button>
+    <button data-tab="essay" onclick="switchTab('essay')" class="mob-nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium">
+      <svg class="w-5 h-5 mb-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
+      Tự luận
+    </button>
+  </nav>
+
+  <!-- ==================== CUSTOM MODAL OVERLAY ==================== -->
+  <div id="app-modal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-900/60 backdrop-blur-sm p-4">
+    <div class="bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 rounded-2xl max-w-md w-full p-6 shadow-2xl">
+      <h3 id="modal-title" class="text-lg font-bold text-slate-900 dark:text-white mb-2"></h3>
+      <div id="modal-body" class="text-sm text-slate-600 dark:text-slate-300 mb-6"></div>
+      <div id="modal-actions" class="flex justify-end gap-2.5"></div>
+    </div>
+  </div>
+
+  <!-- ==================== TOAST NOTIFICATION ==================== -->
+  <div id="toast-container" class="fixed bottom-20 md:bottom-6 right-4 z-50 flex flex-col gap-2 pointer-events-none"></div>
+
+  <!-- ==================== VERBATIM 250-QUESTION BANK DATA ==================== -->
+  <script type="text/plain" id="raw-question-bank">
+1 | C1 | Triết học ra đời vào khoảng thời gian nào? | Thế kỷ I đến thế kỷ II trước công nguyên | Thế kỷ VIII đến thế kỷ VI trước công nguyên | Thế kỷ III đến thế kỷ VI trước công nguyên | Thế kỷ IX đến thế kỷ X trước công nguyên | 1 | Hình thành từ khoảng thế kỷ VIII đến VI TCN.
+2 | C1 | Triết học là gì? | Khoa học của các khoa học | Là thế giới quan | Quan điểm chung về thế giới | Hệ thống quan điểm chung nhất về thế giới; về vị trí, vai trò của con người trong thế giới, là khoa học về những quy luật vận động, phát triển chung nhất của tự nhiên, xã hội và tư duy | 3 | Định nghĩa đầy đủ theo quan điểm Mác - Lênin về hệ thống quan điểm và quy luật chung nhất.
+3 | C1 | Đối tượng của triết học Mác Lênin là gì? | Tất cả các lĩnh vực | Không có đối tượng riêng | Giải quyết mối quan hệ giữa vật chất và ý thức trên lập trường DVBC | Là khoa học của mọi khoa học | 2 | Giải quyết quan hệ vật chất - ý thức trên lập trường duy vật biện chứng.
+4 | C1 | Thế giới quan: | Là quan niệm của con người về thế giới | Là vị trí của con người trong thế giới đó | Là sự hoà nhập giữa tri thức và niềm tin | Là cả a và b | 3 | Bao gồm cả quan niệm về thế giới và vị trí của con người trong thế giới đó.
+5 | C1 | Triết học ra đời ở đâu? | Ở Trung Quốc và Ấn Độ | Ở Hi Lạp và Ai Cập | Ở Phương đông và Phương Tây | Ở Athen | 2 | Xuất hiện gần như đồng thời ở cả phương Đông và phương Tây.
+6 | C1 | Chọn từ thích hợp để có một nhận định đúng “Ở triết học Mác, tính đảng và [......] thống nhất hữu cơ với nhau”? | Tính khoa học | Tính đại chúng | Tính nhân văn | Tính toán | 0 | Tính đảng cộng sản và tính khoa học thống nhất hữu cơ với nhau.
+7 | C1 | Chọn câu trả lời đúng? | Thực tiễn cách mạng của giai cấp tư sản là cơ sở chủ yếu nhất cho sự ra đời của triết học Mác | Thực tiễn cách mạng của giai cấp nông dân là cơ sở chủ yếu nhất cho sự ra đời của triết học Mác | Cả a và b | Thực tiễn cách mạng của giai cấp vô sản là cơ sở chủ yếu nhất cho sự ra đời của triết học Mác | 3 | Thực tiễn cách mạng của giai cấp vô sản thế kỷ XIX là cơ sở chủ yếu nhất.
+8 | C1 | Triết học nghiên cứu thế giới như thế nào? | Như một đối tượng vật chất cụ thể | Như một đối tượng vật chất nhất định | Như một chỉnh thể thống nhất | Cả a, b, c đều sai | 2 | Tiếp cận thế giới trong tính chỉnh thể thống nhất, không tách rời từng bộ phận cụ thể.
+9 | C1 | Đâu là nguồn gốc nhận thức của triết học? | Sự xuất hiện giai cấp | Sự hình thành và phát triển của tư duy trừu tượng, của năng lực khái quát trong nhận thức của con người | Sự phân công lao động xã hội | a, b, c đều sai | 1 | Năng lực tư duy trừu tượng và khái quát hóa (câu A và C thuộc nguồn gốc xã hội).
+10 | C1 | Sử dụng cụm từ thích hợp để có nhận định đúng về vai trò của triết học: “Triết học Mác – Lênin là thế giới quan, phương pháp luận khoa học và cách mạng cho [.....] trong nhận thức và thực tiễn”? | Con vật | Con người | Con dân | Con chiên | 1 | Định hướng nhận thức và hoạt động thực tiễn cho con người.
+11 | C1 | Nhận định nào sau đây là đúng? | Các nhà triết học duy vật đều thuộc chủ nghĩa kinh nghiệm và ngược lại | Các nhà triết học duy tâm đều thuộc chủ nghĩa kinh viện và ngược lại | Cả hai đều đúng | Cả hai đều không đúng | 3 | Duy vật hay duy tâm không đồng nhất máy móc với chủ nghĩa kinh nghiệm hay kinh viện.
+12 | C1 | Triết học Mác ra đời vào thời gian nào? | Những năm 20 của thế kỷ 19 | Những năm 40 của thế kỷ 19 | Những năm 30 của thế kỷ 19 | Những năm 50 của thế kỷ 19 | 1 | Ra đời vào những năm 40 của thế kỷ XIX.
+13 | C1 | Các hình thức cơ bản của phép biện chứng trong lịch sử gồm: | Phép biện chứng tự phát | Phép biện chứng tự phát, phép biện chứng duy tâm, phép biện chứng duy vật | Phép biện chứng chủ quan, phép biện chứng duy tâm, phép biện chứng duy vật | Phép biện chứng tự phát, phép biện chứng duy vật | 1 | Gồm 3 hình thức lịch sử: tự phát, duy tâm và duy vật.
+14 | C1 | Nhận định nào sau đây là đúng? | Triết học không thể hình thành từ mảnh đất trống | Triết học được hình thành từ mảnh đất trống | Triết học được hình thành một cách chủ quan | Triết học ra đời không cần cơ sở | 0 | Triết học phải ra đời trên các tiền đề nhận thức và điều kiện xã hội nhất định.
+15 | C1 | Triết học xuất hiện ở Hi Lạp cổ đại với nghĩa là: | Truy tìm bản chất của đối tượng nhận thức | Là khoa học của mọi khoa học | Yêu mến sự thông thái | Con đường suy ngẫm để dẫn dắt con người tới lẽ phải | 2 | Philosophia có nghĩa gốc là yêu mến sự thông thái.
+16 | C1 | Vấn đề cơ bản của triết học gồm mấy mặt? | Một mặt | Hai mặt | Ba mặt | Bốn mặt | 1 | Gồm 2 mặt: bản thể luận và nhận thức luận.
+17 | C1 | Hoàn thiện năm sinh của Lênin “[.....] – 1924” | 1818 | 1820 | 1890 | 1870 | 3 | V.I. Lênin sinh năm 1870, mất năm 1924.
+18 | C1 | Chủ nghĩa duy vật có các hình thức cơ bản nào? | Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng | Chủ nghĩa duy vật chất phác, chủ nghĩa duy vật biện chứng | Chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật biện chứng | Chủ nghĩa duy vật siêu hình, chủ nghĩa duy vật kinh nghiệm, chủ nghĩa duy vật biện chứng | 0 | Gồm 3 hình thức lịch sử: chất phác, siêu hình và biện chứng.
+19 | C1 | Chủ nghĩa duy tâm gồm mấy phái? | Một phái | Hai phái | Ba phái | Bốn phái | 1 | Gồm 2 phái cơ bản: duy tâm chủ quan và duy tâm khách quan.
+20 | C1 | Triết học Mác – Lênin do ai sáng lập và phát triển? | C.Mác, Ăngghen và Lênin | C. Mác và Lênin | Lê nin và Ăngghen | C.Mác và Ăngghen | 0 | C. Mác và Ph. Ăngghen sáng lập; V.I. Lênin bảo vệ và phát triển.
+21 | C1 | Triết học Mác – Lênin do ai sáng lập? | C.Mác, Ăng ghen và Lênin | C. Mác và Lênin | Lê nin và Ăngghen | C.Mác và Ăngghen | 3 | Khác câu 20, câu này chỉ hỏi người sáng lập ban đầu là C. Mác và Ph. Ăngghen.
+22 | C1 | Tác phẩm “Tuyên ngôn của Đảng cộng sản” được C.Mác – Ăngghen viết năm nào? | 1847 | 1848 | 1849 | 1850 | 1 | Hoàn thành và công bố vào tháng 2 năm 1848.
+23 | C1 | Kiến tạo để có một định nghĩa đúng “Thế giới quan là quan niệm triết học dùng để chỉ hệ thống các tri thức, quan điểm, tình cảm, niềm tin, lý tưởng xác định về [.....] và vị trí của con người”? | Khoa học | Tự nhiên | Xã hội | Thế giới | 3 | Thế giới quan xác định quan niệm về thế giới và vị trí con người.
+24 | C1 | Triết học có chức năng: | Thế giới khách quan. | Phương pháp luận. | Thế giới quan và phương pháp luận. | Đền bù hư ảo | 2 | Hai chức năng cơ bản nhất là thế giới quan và phương pháp luận.
+25 | C1 | Những phát minh của vật lý học cận đại đã bác bỏ khuynh hướng triết học nào? | Duy vật chất phác , duy vật biện chứng | Duy vật siêu hình | Duy vật biện chứng | Duy vật chất phác và duy vật siêu hình | 3 | Bác bỏ quan niệm đồng nhất vật chất với dạng cụ thể/nguyên tử bất biến của cả hai khuynh hướng trước Mác (lưu ý: một số bộ đề chỉ tính B là đối tượng bác bỏ trực tiếp).
+26 | C1 | Khẳng định nào sau đây là đúng: | Toàn bộ hệ thống lý luận của triết học mác xít đều có vai trò thế giới quan và phương pháp luận | Chỉ có luận điểm biện chứng của triết học mác xít mới đóng vai trò phương pháp luận | Chỉ có các quan điểm duy vật trong triết học mác xít mới đóng vai trò thế giới quan | a,b, c đều đúng | 0 | Thế giới quan và phương pháp luận thống nhất trong toàn bộ hệ thống lý luận mácxít.
+27 | C1 | Tiền đề lý luận trực tiếp của sự ra đời chủ nghĩa Mác là gì? | Triết học duy vật cổ đại Hy Lạp | Kinh tế học tư sản hiện đại | Triết học cổ điển Đức, kinh tế chính trị cổ điển Anh, Chủ nghĩa xã hội không tưởng Pháp. | Cả a, b và c đều sai | 2 | Gồm 3 bộ phận lý luận cổ điển của Đức, Anh và Pháp.
+28 | C1 | Thành tựu khoa học nào là tiền đề khoa học tự nhiên của sự ra đời chủ nghĩa Mác? | Định luật bảo toàn chuyển hóa năng lượng; Thuyết tiến hóa | Thuyết tiến hóa; Thuyết tế bào | Thuyết tế bào | Định luật bảo toàn chuyển hóa năng lượng; Thuyết tiến hóa; Thuyết tế bào | 3 | Hội đủ 3 phát minh vĩ đại của khoa học tự nhiên thế kỷ XIX.
+29 | C1 | Nguồn gốc lý luận trực tiếp của triết học Mác là: | Chủ nghĩa duy vật khai sáng Pháp | Triết học cổ điển Đức | Kinh tế chính trị cổ điển Anh | Chủ nghĩa xã hội không tưởng Pháp và Anh | 1 | Riêng triết học Mác kế thừa trực tiếp từ triết học cổ điển Đức (Hêghen, Phoiơbắc).
+30 | C1 | Khẳng định nào sau đây là sai: | Triết học Mác là sự kết hợp phép biện chứng của Hê ghen và chủ nghĩa duy vật của Phoiơbắc | Triết học Mác là sự thống nhất giữa phương pháp biện chứng và thế giới quan duy vật. | Triết học Mác kế thừa và cải tạo phép biện chứng của Hê ghen trên cơ sở duy vật | cả a, b, c đều sai | 0 | Triết học Mác cải tạo và phát triển về chất, không phải sự kết hợp cơ học hai học thuyết cũ.
+31 | C1 | Khẳng định nào sau đây là đúng: | Trong triết học Mác là sự kết hợp phép biện chứng và thế giới quan duy vật thống nhất với nhau. | Triết học Mác là sự tách rời giữa phương pháp biện chứng và thế giới quan duy vật. | Triết học Mác phủ nhận phép biện chứng của Hê ghen trên cơ sở duy vật | cả a, b, c đều đúng | 0 | Triết học Mác thống nhất hữu cơ giữa phép biện chứng và thế giới quan duy vật.
+32 | C1 | “Là hệ thống quan điểm duy vật biện chứng về tự nhiên, xã hội và tư duy – thế giới quan và phương pháp luận khoa học, cách mạng của giai cấp công nhân, nhân dân lao động và các lực lượng xã hội tiến bộ trong nhận thức và cải tạo thế giới” chỉ khái niệm nào? | Khái niệm thế giới quan | Khái niệm triết học | Khái niệm nhân sinh quan | Tất cả các đáp án trên | 1 | Đây là định nghĩa về Triết học Mác - Lênin (phương án B viết gọn là khái niệm triết học).
+33 | C1 | Khẳng định nào sau đây là đúng: | Triết học Mác ra đời vào giữa thế kỷ XIX là một tất yếu lịch sử | Triết học Mác ra đời do thiên tài của Mác và Ăng ghen | Triết học Mác ra đời là hoàn toàn ngẫu nhiên | Triết học Mác ra đời để thực hiện mục đích đã được định trước | 0 | Ra đời do chín muồi các điều kiện kinh tế - xã hội, lý luận và khoa học tự nhiên.
+34 | C1 | Khẳng định nào sau đây là sai: | Triết học Mác là khoa học của mọi khoa học | Vấn đề cơ bản của triết học gồm hai mặt | Triết học là hạt nhân lý luận của thế giới quan | Vấn đề cơ bản của triết học là giải quyết mối quan hệ giữa tư duy và tồn tại | 0 | Triết học Mác đã xóa bỏ quan niệm coi triết học là "khoa học của mọi khoa học".
+35 | C1 | “Con người nhìn nhận thế giới xung quanh cũng như xem xét bản thân mình nhằm xác định cho mình mục đích, ý nghĩa cuộc sống và lựa chọn cách thức hoạt động sao cho phù hợp để đạt được mục đích đặt ra”, chỉ khái niệm nào? | Triết học | Thế giới quan | Nhân sinh quan | Cả b và c | 1 | Định nghĩa nêu cách nhìn nhận thế giới gắn với định hướng mục đích, hành động của con người.
+36 | C1 | V.I Lênin bổ sung và phát triển triết học Mác trong hoàn cảnh nào: | Chủ nghĩa tư bản độc quyền ra đời | Chủ nghĩa tư bản thế giới chưa ra đời | Chủ nghĩa tư bản ở giai đoạn tư do cạnh tranh | Cả a, b và c | 0 | Giai đoạn cuối thế kỷ XIX - đầu thế kỷ XX khi CNTB chuyển sang độc quyền.
+37 | C1 | Một học thuyết triết học chỉ mang tính nhất nguyên khi nào? | Khi thừa nhận tính thống nhất của thế giới | Khi không thừa nhận tính thống nhất của thế giới | Khi thừa nhận một trong hai thực thể vật chất hoặc tinh thần là bản nguyên của thế giới | Khi thừa nhận hai thực thể vật chất và tinh thần cùng tồn tại | 2 | Chỉ thừa nhận một bản nguyên duy nhất (hoặc vật chất, hoặc tinh thần).
+38 | C1 | Quan điểm triết học nào cho rằng sự thống nhất của thế giới không nằm ở tính tồn tại của nó mà ở tính vật chất của nó: | Chủ nghĩa duy tâm | Chủ nghĩa duy vật | a và b đều đúng | a và b đều sai | 1 | Khẳng định tính thống nhất của thế giới nằm ở tính vật chất là lập trường duy vật.
+39 | C1 | Cho rằng thế giới tinh thần quyết định thế giới vật chất sẽ rơi vào quan điểm triết học nào? | Chủ nghĩa duy tâm | Chủ nghĩa duy vật | Chủ nghĩa duy vật siêu hình | a và b | 0 | Đề cao tinh thần có trước và quyết định vật chất là lập trường duy tâm.
+40 | C1 | Phương pháp biện chứng là gì? | Cách thức người ta sử dụng để đạt mục đích | Cách nghiên cứu thế giới trong mối liên hệ, vận động, phát triển | Cách nghiên cứu thế giới trong sự cô lập, tĩnh tại | Các phương án trên đều đúng | 1 | Xem xét sự vật trong mối liên hệ phổ biến, vận động và phát triển.
+41 | C1 | Phương pháp siêu hình là gì? | Cách thức người ta sử dụng để đạt mục đích | Cách nghiên cứu thế giới trong liên hệ, vận động, phát triển | Cách nghiên cứu thế giới trong sự cô lập, tĩnh tại | Các phương án trên đều đúng | 2 | Xem xét sự vật trong trạng thái cô lập, tách rời và tĩnh tại.
+42 | C1 | Tạo nên vấn đề cơ bản của triết học gồm: | Thế giới quan – nhân sinh quan | Tự nhiên – xã hội | Tư duy – tồn tại | Quy luật – phạm trù | 2 | Xoay quanh mối quan hệ giữa tư duy và tồn tại (ý thức và vật chất).
+43 | C1 | Khẳng định nào sau đây là sai: | Triết học Mác là duy lý | Triết học Mác là sự thống nhất giữa phương pháp biện chứng và thế giới quan duy vật. | Triết học Mác kế thừa và cải tạo phép biện chứng của Hêghen trên cơ sở duy vật | Triết học Mác có nguồn gốc lý luận trực tiếp là triết học cổ điển Đức | 0 | Triết học Mác là duy vật biện chứng, khắc phục hạn chế phiến diện của chủ nghĩa duy lý.
+44 | C1 | Quan điểm Duy vật cho rằng: | Con người có khả năng nhận thức thế giới | Ý thức có trước và quyết định vật chất | Con người không có khả năng nhận thức thế giới | Vật chất có trước và quyết định ý thức | 3 | Khẳng định vật chất có trước và quyết định ý thức.
+45 | C1 | Các nhà Khả tri cho rằng: | Con người có khả năng nhận thức thế giới | Ý thức có trước và quyết định vật chất | Con người không có khả năng nhận thức thế giới | Vật chất có trước và quyết định ý thức | 0 | Khẳng định con người có khả năng nhận thức được thế giới.
+46 | C1 | Xác định thời gian xuất hiện của hình thức Chủ nghĩa duy vật biện chứng? | Thời cổ đại | Thế kỷ XVII, XVIII | Những năm 40 của thế kỷ XIX | Không có đáp án nào đúng | 2 | Chủ nghĩa duy vật biện chứng hình thành vào những năm 40 thế kỷ XIX.
+47 | C1 | Hạn chế chung của các quan niệm trước Mác về vật chất là: | Coi vật chất là vật cụ thể, hữu hình, cảm tính | Coi vật chất gắn liền với vận động | Coi vật chất là cái vô hạn | Các phương án trên đều đúng | 0 | Đều đồng nhất vật chất với các dạng vật thể cụ thể, hữu hình, cảm tính.
+48 | C1 | Vấn đề cơ bản của Triết học hiện đại là vấn đề quan hệ giữa: | Tư duy và vật chất. | Tư duy và tồn tại. | Duy vật và biện chứng. | Sự vật và hiện tượng. | 1 | Theo Ph. Ăngghen, đó là mối quan hệ giữa tư duy và tồn tại.
+49 | C1 | Hoàn thiện và điền từ đúng vào câu: “Triết học là hệ thống quan điểm lý luận chung nhất về thế giới và vị trí [....] trong thế giới đó”? | Nhân dân | Con người | Nhân loại | Tự nhiên | 1 | Khẳng định vị trí của con người trong thế giới.
+50 | C1 | Xem vật chất và tinh thần là hai bản nguyên có thể cùng quyết định nguồn gốc và sự vận động của thế giới là quan điểm: | Duy vật | Duy tâm | Nhất nguyên | Nhị nguyên | 3 | Nhị nguyên luận coi vật chất và tinh thần tồn tại song song, độc lập quyết định thế giới.
+51 | C1 | Chỉ rõ với tư cách là một hình thái ý thức xã hội, triết học có nguồn gốc? | Nguồn gốc nhận thức và nguồn gốc xã hội | Nguồn gốc nhận thức | Nguồn gốc xã hội | Không có nguồn gốc | 0 | Triết học ra đời từ cả hai nguồn gốc: nhận thức và xã hội.
+52 | C1 | Lồng ghép để điền từ đúng vào nhận định “Sự xuất hiện của giai cấp [......] trên vũ đài lịch sử với tư cách là một lực lượng chính trị - xã hội độc lập là nhân tố chính trị - xã hội quan trọng cho sự ra đời của triết học Mác”? | Tư sản | Phong kiến | Vô sản | Nông dân | 2 | Giai cấp vô sản bước lên vũ đài lịch sử là nhân tố chính trị - xã hội quyết định.
+53 | C1 | Ai là người bổ sung và phát triển triết học Mác - Lênin? | Lênin | Hêghen | Mác - Ăngghen | Kant | 0 | V.I. Lênin là người bảo vệ, bổ sung và phát triển triết học Mác trong thời đại mới.
+54 | C2A | Vị mặn của muối là do cảm giác của con người quy định. Luận điểm đó thuộc quan điểm nào? | Chủ nghĩa duy vật siêu hình | Chủ nghĩa duy vật biện chứng | Chủ nghĩa duy tâm khách quan | Chủ nghĩa duy tâm chủ quan | 3 | Quy thuộc tính sự vật vào cảm giác cá nhân là đặc trưng của duy tâm chủ quan.
+55 | C2A | Quan niệm thừa nhận sự tồn tại hiện thực của thế giới tự nhiên, nhưng lại cho rằng nguồn gốc của nó là “sự tha hóa” của “tinh thần thế giới” thuộc trường phái triết học nào? | Duy vật biện chứng | Duy vật siêu hình | Duy tâm khách quan | Duy tâm chủ quan | 2 | Coi thế giới là "sự tha hóa" của "tinh thần thế giới" (Hêghen) là duy tâm khách quan.
+56 | C2A | Các hình thức vận động được sắp xếp theo thứ tự từ thấp đến cao như sau: | 1.vận động vật lí/ 2.vận động cơ học/ 3.vận động sinh học/ 4.vận động xã hội/ 5.vận động hóa học. | 1.vận động cơ học/ 2.vận động vật lí/ 3.vận động sinh học/ 4.vận động xã hội/ 5.vận động hóa học. | 1.vận động cơ học/ 2.vận động vật lí/ 3.vận động hóa học/ 4.vận động sinh học/ 5.vận động xã hội. | 1.vận động vật lí/ 2.vận động cơ học/ 3.vận động sinh học/ 4.vận động xã hội/ 5.vận động hóa học. | 2 | Thứ tự đúng từ thấp đến cao: cơ học → vật lý → hóa học → sinh học → xã hội.
+57 | C2A | Kết hợp giữa chủ nghĩa duy tâm chủ quan và chủ nghĩa duy tâm khách quan tạo thành quan điểm triết học nào? | Duy vật | Duy lý | Duy ngã | Duy tâm | 3 | Hai hình thức này hợp thành toàn bộ trường phái chủ nghĩa duy tâm.
+58 | C2A | Chọn đáp án đúng trong quan niệm về vật chất của chủ nghĩa duy vật thời cổ đại | Đồng nhất vật chất với khối lượng, giải thích mọi hiện tượng của thế giới theo những chuẩn mực thuần túy cơ học | Quy vật chất về một hay một vài dạng cụ thể và xem chúng là khởi nguyên của thế giới | Cả a và b đều đúng | Cả a và b đều sai | 1 | Duy vật cổ đại quy vật chất về một hoặc vài dạng cụ thể như nước, lửa, khí, nguyên tử.
+59 | C2A | Quan điểm triết học nào cho rằng, đặc trưng cơ bản nhất của mọi sự vật, hiện tượng là sự tồn tại lệ thuộc vào cảm giác của con người? | Duy tâm khách quan | Duy tâm chủ quan | Duy vật biện chứng | Duy vật siêu hình | 1 | Cho rằng sự tồn tại của sự vật lệ thuộc vào cảm giác con người là duy tâm chủ quan.
+60 | C2B | Chọn câu trả lời đúng. Dân gian có câu: “Năng nhặt, chặt bị”. Câu nói đó thể hiện quan niệm: | Phải chú ý tới lượng để chuyển thành chất | Chỉ cần chú ý tới lượng | Phải chú ý tới chất | Không có đáp án nào đúng | 0 | Minh họa quy luật lượng - chất: tích lũy dần về lượng sẽ dẫn đến biến đổi về chất.
+61 | C2A | Chọn đáp án đúng về mối quan hệ biện chứng giữa vật chất và ý thức trong quan điểm của CNDVBC? | Vật chất quyết định ý thức và ý thức tác động trở lại vật chất thông qua hoạt động của con người. | Ý thức tác động trở lại vật chất thông qua hoạt động của con người. | Vật chất quyết định ý thức | Ý thức và vật chất tác động lẫn nhau | 0 | Nêu đủ hai chiều: vật chất quyết định ý thức và ý thức tác động trở lại qua hoạt động con người.
+62 | C2A | Theo quan điểm duy vật biện chứng, Không gian là: | Khoảng trống | Kết cấu, độ dài ngắn, cao thấp | Hình thức tồn tại của vật chất xét về mặt quảng tính, sự cùng tồn tại, trật tự, kết cấu và sự tác động lẫn nhau. | Không có đáp án nào | 2 | Định nghĩa chuẩn về không gian: hình thức tồn tại xét về quảng tính, trật tự và kết cấu.
+63 | C2A | Theo quan điểm của chủ nghĩa duy vật biện chứng thì: | Vận động của vật chất không được bảo toàn | Vận động của vật chất được bảo toàn về số lượng, không được bảo toàn về chất lượng | Vận động của vật chất không được bảo toàn về số lượng, được bảo toàn về chất lượng | Vận động của vật chất được bảo toàn về số lượng và chất lượng | 3 | Vận động được bảo toàn cả về số lượng lẫn chất lượng (khả năng chuyển hóa hình thức).
+64 | C2A | Đặc tính chung, thống nhất của vật chất theo quan điểm của CNDVBC là gì? | Tính chủ quan | Tính phụ thuộc | Tính vật chất – tính tồn tại độc lập không phụ thuộc vào ý thức | Tất cả các đáp án trên | 2 | Đặc tính cốt lõi là tính thực tại khách quan, tồn tại độc lập không phụ thuộc ý thức.
+65 | C2A | Chọn những cụm từ để hoàn chỉnh định nghĩa Vật chất: “Vật chất là ........ triết học dùng để chỉ thực tại khách quan ..... cho con người trong cảm giác, được cảm giác của chúng ta ....... , tồn tại ............... vào cảm giác” | được đem lại / chép lại chụp lại, phản ánh / không phụ thuộc | một phạm trù / được đem lại / chép lại chụp lại, phản ánh / không phụ thuộc | một phạm trù triết học / chép lại chụp lại / không phụ thuộc | một phạm trù triết học / được đem lại / chép lại chụp lại, phản ánh / phụ thuộc | 1 | Khớp chính xác bốn cụm từ còn thiếu trong định nghĩa vật chất kinh điển của V.I. Lênin.
+66 | C2A | CNDVBC quan niệm ý thức là: | Sản phẩm của vật chất có tổ chức cao là bộ não người | Hình ảnh chủ quan của thế giới khách quan | Sự phản ánh của thế giới khách quan vào óc người trên cơ sở của lao động và ngôn ngữ | Cả a, b, c | 3 | Cả ba phương án đều phản ánh đúng nguồn gốc tự nhiên, bản chất và nguồn gốc xã hội của ý thức.
+67 | C2A | Đồng nhất vật chất với khối lượng, giải thích mọi hiện tượng của thế giới theo những chuẩn mực thuần túy cơ học, là quan điểm của? | Chủ nghĩa duy vật thời cổ đại | Chủ nghĩa duy vật siêu hình | Chủ nghĩa duy vật biện chứng | Chủ nghĩa duy tâm | 1 | Đây là hạn chế điển hình của chủ nghĩa duy vật siêu hình (thế kỷ XVII - XVIII).
+68 | C2A | Chọn đáp án đúng về vật chất của chủ nghĩa Mác? | Vật chất là cái mà khi tác động vào các giác quan của con người thì đem lại cho con người cảm giác | Vật chất là cái mà khi tác động vào các giác quan của con người thì không đem lại cho con người cảm giác | Vật chất tồn tại tách biệt với giác quan của con người | Cả b và c | 0 | Theo định nghĩa của Lênin, vật chất tác động vào giác quan sẽ đem lại cảm giác cho con người.
+69 | C2A | Quan điểm Duy tâm cho rằng: | Ý thức là sản phẩm của vật chất có tổ chức cao là bộ não người | Ý thức là hình ảnh chủ quan của thế giới khách quan | Ý thức là sự phản ánh của thế giới khách quan vào óc người trên cơ sở của lao động và ngôn ngữ | Ý thức là cái có trước và quyết định vật chất | 3 | Luận điểm cốt lõi của duy tâm là ý thức có trước và quyết định vật chất.
+70 | C2A | Ý thức được sinh ra và tồn tại ở: | Bộ não người | Bên ngoài con người | Tách rời não người | Các phương án trên đều đúng | 0 | Bộ não người là cơ quan vật chất duy nhất có tổ chức cao sản sinh ra ý thức.
+71 | C2B | Dân gian có câu: “Góp gió thành bão”. Câu nói đó thể hiện quan niệm: | Chất của sự vật thay đổi | Lượng của sự vật thay đổi | Tích lũy về lượng để thay đổi về chất | Sự chuyển hóa từ chất thành lượng | 2 | Thể hiện rõ quy luật tích lũy về lượng đạt ngưỡng sẽ tạo bước nhảy thay đổi về chất.
+72 | C2A | Chọn phương án đúng: | Vận động của vật chất phụ thuộc vào ý thức con người | Vận động là sự dịch chuyển vị trí của các vật thể trong không gian | Vận động là mọi biến đổi nói chung | Nguyên nhân vận động nằm ngoài sự vật | 2 | Theo Ph. Ăngghen, vận động theo nghĩa chung nhất bao gồm mọi sự biến đổi nói chung.
+73 | C2A | Đâu là quan điểm duy vật biện chứng? | Ý thức tác động trở lại vật chất thông qua hoạt động thực tiễn của con người | Nguyên nhân vận động nằm ngoài sự vật | Ý thức có trước và quyết định vật chất | Không gian, thời gian, vận động và vật chất tách rời nhau | 0 | Khẳng định tính độc lập tương đối và sự tác động trở lại của ý thức thông qua thực tiễn.
+74 | C2A | Quan điểm duy tâm được hiểu như thế nào? | Ý thức tác động trở lại vật chất thông qua hoạt động thực tiễn của con người | Nguyên nhân vận động nằm ngoài sự vật | Ý thức có trước và quyết định vật chất | Không gian, thời gian, vận động và vật chất tách rời nhau | 2 | Coi ý thức là cái có trước và quyết định sự tồn tại của thế giới vật chất.
+75 | C2A | Chọn phương án chỉ quan điểm duy vật siêu hình: | Ý thức tác động trở lại vật chất thông qua hoạt động thực tiễn của con người. | Nguyên nhân vận động là do thượng đế. | Ý thức có trước và quyết định vật chất. | Không gian, thời gian, vận động và vật chất tách rời nhau. | 3 | Duy vật siêu hình tách rời không gian, thời gian và vận động khỏi vật chất.
+76 | C2A | Hình thức tồn tại của vật chất là: | Không gian và thời gian | Vật chất và ý thức | Tư duy và tồn tại | Vận động và đứng im | 0 | Không gian và thời gian là hình thức tồn tại (còn vận động là phương thức tồn tại).
+77 | C2A | Theo quan điểm duy vật biện chứng: | Vật chất phụ thuộc vào ý thức | Vận động chỉ là sự dịch chuyển vị trí của vật thể trong không gian | Vận động có nguyên nhân bên ngoài | Vận động là mọi biến đổi nói chung | 3 | Vận động bao hàm mọi sự thay đổi và quá trình diễn ra trong vũ trụ.
+78 | C2B | Phép biện chứng duy vật của Mác có đặc trưng nào sau đây: | Ngây thơ chất phác | Biện chứng của ý niệm tuyệt đối | Thống nhất giữa thế giới quan DVBC và phương pháp luận BCDV | Giản đơn, máy móc | 2 | Đặc trưng nổi bật là sự thống nhất hữu cơ giữa thế giới quan duy vật và phương pháp biện chứng.
+79 | C2A | Kiến tạo để có một khái niệm đúng “Bản chất của [.....] là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan vào đầu óc con người”? | Ý thức | Vật chất | Tinh thần | Vật chất và ý thức | 0 | Đây là định nghĩa chuẩn về bản chất của ý thức trong triết học Mác - Lênin.
+80 | C2B | Phép biện chứng duy tâm của Hêghen là: | Ngây thơ chất phác | Thống nhất giữa thế giới quan DVBC và phương pháp luận BCDV | Biện chứng của ý niệm tuyệt đối | Giản đơn, máy móc | 2 | Hêghen xây dựng hệ thống biện chứng dựa trên sự tự vận động của "ý niệm tuyệt đối".
+81 | C2A | Hợp thành nguồn gốc xã hội của ý thức gồm: | Vật chất và ý thức | Lao động và ngôn ngữ | Thế giới khách quan và bộ óc | Ý thức không có nguồn gốc | 1 | Lao động và ngôn ngữ là hai nhân tố quyết định thuộc nguồn gốc xã hội (bộ não và thế giới khách quan là nguồn gốc tự nhiên).
+82 | C2A | Quan điểm duy vật biện chứng cho rằng: | Ý thức là hình ảnh chủ quan về thế giới khách quan | Ý thức là sự tự thân | Ý thức thuộc về đầu óc con người nên nó không phụ thuộc vào yếu tố khác | Ý thức quyết định vật chất | 0 | Ý thức mang nội dung khách quan nhưng được phản ánh qua lăng kính chủ quan của con người.
+83 | C2A | Quan điểm duy tâm cho rằng: | Ý thức là hình ảnh chủ quan về thế giới khách quan | Ý thức là nguyên thể đầu tiên, tồn tại vĩnh viễn là nguyên nhân sinh thành, chi phối sự tồn tại, biến đổi của toàn bộ thế giới vật chất | Ý thức chịu sự quyết định của vật chất | Vật chất quyết định ý thức | 1 | Coi ý thức là bản nguyên đầu tiên sinh thành và chi phối toàn bộ thế giới vật chất.
+84 | C2C | Chọn câu trả lời đúng. Theo quan điểm của triết học duy vật biện chứng thì bản chất của nhận thức là: | Tuỳ vào năng lực bẩm sinh | Sự nỗ lực của từng cá nhân | Sự phản ánh chủ động năng động, sáng tạo thế giới khách quan thông qua hoạt động của con người | Dựa vào sự phong phú của hiện thực khách quan | 2 | Nhận thức là quá trình phản ánh tích cực, năng động, sáng tạo hiện thực thông qua thực tiễn.
+85 | C2B | Nguyên lý của phép biện chứng duy vật gồm: | Nguyên lý về mối liên hệ phổ biến, nguyên lý về sự phát triển | Nguyên nhân và kết quả | Tất nhiên và ngẫu nhiên | Nội dung và hình thức | 0 | Có 2 nguyên lý cơ bản là mối liên hệ phổ biến và sự phát triển (ba đáp án còn lại là cặp phạm trù).
+86 | C2B | Hãy chọn một đáp án đúng nhất: | Mối liên hệ là sự tác động qua lại, sự quy định của các sự vật | Mối liên hệ là sự tác động lẫn nhau, sự quy định lẫn nhau giữa các sự vật hay giữa các mặt của sự vật. Liên hệ trong những điều kiện nhất định thì gây nên chuyển hóa. | Mối liên hệ của các sự vật là chủ quan và phổ biến | Mối liên hệ của mọi sự vật là như nhau | 1 | Đầy đủ nhất vì nêu cả tác động, quy định lẫn nhau và khả năng chuyển hóa trong điều kiện nhất định.
+87 | C2B | Quan điểm Toàn diện có cơ sở lí luận là: | Nguyên lí về sự phát triển | Quy luật mâu thuẫn | Nguyên lí về mối liên hệ phổ biến | Không có đáp án nào | 2 | Rút ra trực tiếp từ nguyên lý về mối liên hệ phổ biến.
+88 | C2B | CNDVBC hiểu Phát triển là gì? | Sự vận động theo chu kì khép kín, thẳng đứng, liên tục | Sự vận động đi lên theo đường thẳng | Là quá trình vận động đi lên từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn, từ chất cũ đến chất mới ở trình độ cao hơn | Có tính chủ quan | 2 | Là khuynh hướng vận động tiến lên từ thấp đến cao, từ kém hoàn thiện đến hoàn thiện hơn.
+89 | C2B | Phát triển có những tính chất gì? | Tính khách quan, tính phổ biến | Tính khách quan, tính không ngang bằng nhau | Tính chủ quan | Tính khách quan, tính phổ biến, tính kế thừa, tính đa dạng phong phú | 3 | Bao gồm đủ 4 tính chất: khách quan, phổ biến, kế thừa và đa dạng, phong phú.
+90 | C2B | Tính chất của mối liên hệ phổ biến là: | Tính khách quan, tính phổ biến, tính đa dạng phong phú | Tính khách quan, tính phổ biến | Tính khách quan, tính kế thừa, tính quanh co phức tạp | Tính chủ quan | 0 | Gồm 3 tính chất cơ bản: khách quan, phổ biến và đa dạng, phong phú.
+91 | C2B | Câu nói: “Miệng nam mô, bụng bồ dao găm” thể hiện quan điểm nào dưới đây: | Hiện tượng phản ánh trùng khớp với bản chất | Hiện tượng là cái thể hiện bên ngoài, bản chất là cái bên trong của sự vật. | Hiện tượng và bản chất về cơ bản là phù hợp với nhau. | Hiện tượng phản ánh không đúng với bản chất | 3 | Minh họa trường hợp hiện tượng giả tạo bên ngoài phản ánh xuyên tạc, không đúng bản chất bên trong.
+92 | C2C | Chọn câu trả lời đúng về quan hệ giữa thực tiễn và nhận thức? | Nhận thức tồn tại độc lập với thực tiễn | Thực tiễn chỉ là điểm khởi đầu của nhận thức | Thực tiễn là điểm khởi đầu và cũng là điểm kết thúc của một vòng khâu nhận thức | Thực tiễn là điểm kết thúc của nhận thức | 2 | Thực tiễn vừa là điểm khởi đầu (cơ sở, động lực) vừa là điểm kết thúc (mục đích, tiêu chuẩn kiểm nghiệm) của một vòng khâu nhận thức.
+93 | C2B | Quan niệm duy vật biện chứng cho rằng: | Sự vật hiện tượng tồn tại biệt lập, không vận động, không phát triển | Mọi sự vật hiện tượng tồn tại trong sự liên hệ, tác động qua lại lẫn nhau | Liên hệ của sự vật hiện tượng là chủ quan và phổ biến | Các sự vật của thế giới không có sự ràng buộc lẫn nhau | 1 | Mọi sự vật, hiện tượng đều nằm trong các mối liên hệ và tác động qua lại khách quan.
+94 | C2B | Các sự vật vừa tồn tại khách quan, vừa quy định và chuyển hoá lẫn nhau: | Là quan điểm duy tâm | Là quan điểm biện chứng | Là quan điểm duy vật biện chứng | Là quan điểm duy vật siêu hình | 2 | Kết hợp cả tính khách quan (duy vật) và sự quy định, chuyển hóa lẫn nhau (biện chứng).
+95 | C2B | Cho rằng cảm giác là nền tảng của mối liên hệ giữa các sự vật: | Quan điểm duy tâm siêu hình | Quan điểm duy tâm chủ quan | Quan điểm duy vật | Quan điểm duy tâm khách quan | 1 | Lấy cảm giác chủ quan làm cơ sở gắn kết các sự vật là lập trường duy tâm chủ quan.
+96 | C2B | Tính thống nhất vật chất của thế giới là cơ sở của mối liên hệ giữa các sự vật hiện tượng: | Là quan điểm duy tâm chủ quan | Là quan điểm duy vật siêu hình | Là quan điểm duy tâm khách quan | Là quan điểm duy vật biện chứng | 3 | Đây là luận điểm khẳng định cơ sở khách quan của mối liên hệ theo duy vật biện chứng.
+97 | C2B | Theo quan điểm duy vật biện chứng có mấy cặp phạm trù cơ bản: | Bốn cặp phạm trù | Năm cặp phạm trù | Sáu cặp phạm trù | Bảy cặp phạm trù | 2 | Gồm 6 cặp phạm trù cơ bản của phép biện chứng duy vật.
+98 | C2B | Cái riêng là gì? | Là phạm trù triết học dùng để chỉ một sự vật, hiện tượng nhất định | Là phạm trù triết học chỉ thuộc tính của sự vật, lặp lại trong nhiều sự vật khác | Là phạm trù triết học chỉ thuộc tính của sự vật, không lặp lại ở đâu khác | Là cái đơn nhất | 0 | Phạm trù dùng để chỉ một sự vật, hiện tượng hay quá trình riêng lẻ nhất định.
+99 | C2B | Phạm trù nào dùng để chỉ những mặt, những thuộc tính không những có ở một sự vật, hiện tượng nào đó, mà còn lặp lại trong nhiều sự vật, hiện tượng khác? | Phạm trù Cái riêng | Phạm trù Cái chung | Phạm trù Cái đơn nhất | Tất cả các đáp án | 1 | Những mặt, thuộc tính lặp lại trong nhiều sự vật, hiện tượng khác nhau là cái chung.
+100 | C2B | Theo quan điểm duy vật biện chứng: | Cái riêng tồn tại tách rời cái chung | Cái chung tồn tại bên ngoài cái riêng | Cái chung và cái đơn nhất chỉ tồn tại trong cái riêng, như là các mặt của cái riêng | Các phương án trên đều đúng | 2 | Cái chung và cái đơn nhất không tồn tại tách rời mà chỉ tồn tại trong cái riêng.
+101 | C2C | Chọn đáp án sai. Thực tiễn có vai trò như thế nào với nhận thức: | Động lực của nhận thức | Mục đích của nhận thức | Nguồn gốc của nhận thức | Nhận thức không cần có thực tiễn | 3 | Sai vì nhận thức luôn bắt nguồn từ thực tiễn và gắn liền với thực tiễn.
+102 | C2B | Phạm trù triết học nào dùng để chỉ các mặt, các đặc điểm chỉ vốn có ở một sự vật, hiện tượng mà không lặp lại ở sự vật, hiện tượng khác. | Phạm trù Cái riêng | Phạm trù Cái chung | Cả a và b | Phạm trù Cái đơn nhất | 3 | Đặc điểm chỉ có ở một sự vật, không lặp lại ở sự vật khác là Cái đơn nhất.
+103 | C2B | Quan điểm duy tâm khách quan cho rằng: | Nguyên nhân của mọi hiện tượng là ở một thực thể tinh thần tồn tại bên ngoài con người | Nguyên nhân sinh ra kết quả nên thường có trước kết quả | Liên hệ nhân quả có tính khách quan | Nguyên nhân và kết quả chỉ là những kí hiệu mà con người dùng để ghi lại cảm giác của mình | 0 | Quy nguyên nhân mọi hiện tượng về lực lượng tinh thần bên ngoài con người.
+104 | C2B | Quan điểm duy vật biện chứng cho rằng: | Nguyên nhân của mọi hiện tượng là ở một thực thể tinh thần tồn tại bên ngoài con người | Nguyên nhân sinh ra kết quả nên thường có trước kết quả | Liên hệ nhân quả có tính chủ quan | Nguyên nhân và kết quả chỉ là những kí hiệu mà con người dùng để ghi lại cảm giác của mình | 1 | Nguyên nhân sinh ra kết quả nên luôn có trước kết quả về mặt thời gian.
+105 | C2B | Quan điểm duy vật biện chứng cho rằng mối quan hệ nhân quả có tính: | Khách quan, phổ biến, kế thừa | Trừu tượng, chủ quan | Kế thừa, lịch sử cụ thể | Khách quan, phổ biến, tất yếu | 3 | Ba tính chất cơ bản của liên hệ nhân quả là khách quan, phổ biến và tất yếu.
+106 | C2B | Quan điểm duy vật biện chứng cho rằng: | Trong quá trình vận động, phát triển, nguyên nhân có thể chuyển hóa thành kết quả | Kết quả có trước và sinh ra nguyên nhân | Nguyên nhân và kết quả phụ thuộc vào ý thức của con người | Các phương án trên đều đúng | 0 | Trong chuỗi nhân quả, nguyên nhân và kết quả có thể chuyển hóa vị trí cho nhau.
+107 | C2B | Tất nhiên là: | Cái do ngẫu hợp của hoàn cảnh tạo nên | Cái có thể xuất hiện cũng có thể không | Cái do nguyên nhân cơ bản bên trong sự vật, hiện tượng quy định và trong điều kiện nhất định phải xảy ra đúng như thế không thể khác | Cái lặp lại ở nhiều sự vật khác nhau | 2 | Do nguyên nhân cơ bản bên trong quy định, gặp điều kiện phù hợp chắc chắn xảy ra như thế.
+108 | C2B | Tất nhiên và ngẫu nhiên đều tồn tại khách quan trong sự thống nhất hữu cơ, là quan điểm của: | Chủ nghĩa duy vật biện chứng | Chủ nghĩa duy tâm chủ quan | Chủ nghĩa duy vật thời cổ đại và chủ nghĩa duy vật siêu hình | Cả b và c | 0 | Khẳng định cả hai tồn tại khách quan và thống nhất hữu cơ là lập trường duy vật biện chứng.
+109 | C2B | Chỉ rõ đáp án đúng cho quan điểm: “[....] là khái niệm dùng để chỉ tính quy định khách quan vốn có của sự vật, hiện tượng; là sự thống nhất hữu cơ của các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác” | Độ | Chất | Lượng | Điểm nút | 1 | Định nghĩa chuẩn của phạm trù Chất.
+110 | C2B | Bản chất là gì? | Dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng và thể hiện mình qua các hiện tượng tương ứng của đối tượng. | Biểu hiện ra bên ngoài của những mặt, những mối liên hệ làm nên sự vật | Tổng hợp các mặt, các yếu tố, quá trình tạo nên sự vật | Những mối liên hệ bên trong sự vật | 0 | Tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong đối tượng.
+111 | C2B | Hình thức là gì? | Tổng hợp các mặt, các yếu tố, quá trình tạo nên sự vật | Dùng để chỉ phương thức tồn tại, biểu hiện và phát triển của sự vật, hiện tượng; là hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố cấu thành của sự vật hiện tượng. | Chỉ là cái bề ngoài của sự vật | Các phương án trên đều đúng | 1 | Phương thức tồn tại, biểu hiện và hệ thống liên kết tương đối bền vững giữa các yếu tố.
+112 | C2B | Quan điểm DVBC cho rằng mối quan hệ giữa nội dung và hình thức thể hiện ở chỗ: | Nội dung và hình thức không có mối liên hệ | Nội dung và hình thức gắn bó với nhau là do cảm giác của con người. | Nội dung và hình thức của sự vật, hiện tượng thống nhất chặt chẽ trong mối liên hệ phụ thuộc lẫn nhau, nhưng nội dung giữ vai trò quyết định | Hình thức quyết định nội dung | 2 | Nội dung và hình thức thống nhất biện chứng, trong đó nội dung giữ vai trò quyết định.
+113 | C2B | Tạo nên một khái niệm đúng bằng việc lựa chọn đáp án “[....] là khái niệm dùng để chỉ giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra, là bước ngoặt cơ bản trong sự biến đổi về lượng”? | Độ | Điểm nút | Lượng | Bước nhảy | 3 | Giai đoạn chuyển hóa cơ bản về chất do tích lũy về lượng trước đó là Bước nhảy.
+114 | C2B | Hiện tượng là gì? | Là những mối liên hệ ở bên trong sự vật. | Dùng để chỉ những biểu hiện của các mặt, mối liên hệ tất nhiên tương đối ổn định ở bên ngoài | Tổng hợp các mặt, các yếu tố, quá trình tạo nên sự vật | Những mối liên hệ bên ngoài sự vật | 1 | Là sự biểu hiện ra bên ngoài của các mặt, mối liên hệ tất nhiên thuộc bản chất.
+115 | C2B | Theo quan điểm duy vật biện chứng: | Bản chất và hiện tượng tồn tại biệt lập | Bản chất và hiện tượng đều có tính chủ quan | Bản chất và hiện tượng đều tồn tại khách quan trong mối liên hệ hữu cơ, cái này không thể tồn tại thiếu cái kia | Các phương án trên đều đúng | 2 | Bản chất và hiện tượng đều khách quan, gắn bó hữu cơ và không tồn tại tách rời.
+116 | C2B | Lồng ghép để điền từ đúng vào nhận định “[......] là phạm trù triết học dùng để chỉ tổng thể các mối liên hệ khách quan, tất nhiên, tương đối ổn định bên trong, quy định sự vận động, phát triển của đối tượng và thể hiện mình qua các hiện tượng tương ứng của đối tượng”? | Nội dung | Hình thức | Bản chất | Hiện tượng | 2 | Đây là định nghĩa chuẩn của phạm trù Bản chất.
+117 | C2B | “Là tổng thể các tiền đề của sự biến đổi, sự hình thành của hiện thực mới, là cái có thể có, nhưng ngay lúc này thì chưa có” chỉ phạm trù nào? | Phạm trù Khả năng | Phạm trù Hiện thực | Phạm trù Nguyên nhân | Phạm trù Kết quả | 0 | Cái có thể xảy ra khi hội đủ điều kiện nhưng hiện tại chưa có là Khả năng.
+118 | C2B | Hiện thực là gì? | Là cái chưa có, chưa tới nhưng sẽ có sẽ tới khi có các điều kiện tương ứng | Là cái đang có, đang tồn tại khách quan trong thực tế | Là cái sắp có | Là cái không thể xảy ra | 1 | Phạm trù chỉ những gì đang có, đang tồn tại khách quan trên thực tế.
+119 | C2B | Xác định mối quan hệ giữa khả năng và hiện thực? | Khả năng chính là hiện thực | Khả năng và hiện thực tách rời nhau | Khả năng và hiện thực thống nhất biện chứng với nhau | Cả a và b | 2 | Tồn tại trong sự thống nhất biện chứng và chuyển hóa lẫn nhau trong quá trình phát triển.
+120 | C2B | Quy luật được hiểu là: | Mối liên hệ bên trong của sự vật | Tất cả các mối liên hệ của sự vật | Mối liên hệ phổ biến, khách quan, bản chất, bền vững, tất yếu giữa các đối tượng và nhất định tác động khi có các điều kiện phù hợp. | Cả a và b | 2 | Mối liên hệ phổ biến, khách quan, bản chất, bền vững, tất yếu giữa các đối tượng.
+121 | C2B | Phép biện chứng duy vật có mấy quy luật cơ bản? | 3 | 4 | 5 | 6 | 0 | Gồm 3 quy luật: Lượng - chất, Mâu thuẫn và Phủ định của phủ định.
+122 | C2B | Tạo nên một khái niệm đúng bằng việc lựa chọn đáp án cho quan điểm “Phạm trù [....] là hình thức hoạt động trí óc phổ biến của con người, là những mô hình tư tưởng phản ánh những thuộc tính và mối liên hệ vốn có ở tất cả các đối tượng hiện thực”? | Triết học | Cái chung | Nguyên nhân | Tất nhiên | 0 | Đây là định nghĩa chuẩn về "Phạm trù triết học".
+123 | C2B | Sự vận động, phát triển bắt đầu từ: | Những thay đổi dần dần về lượng | Thay đổi về chất | Điểm nút | Bước nhảy | 0 | Mọi biến đổi đều khởi đầu từ sự tích lũy dần dần về lượng trước khi đổi về chất.
+124 | C2B | Bước nhảy là gì? | Có những thay đổi về lượng | Khi thay đổi về lượng đạt đến điểm nút | Chỉ giai đoạn chuyển hóa cơ bản về chất của sự vật, hiện tượng do những thay đổi về lượng trước đó gây ra. | Cả a và b | 2 | Giai đoạn chuyển hóa cơ bản về chất của sự vật do thay đổi về lượng trước đó gây ra.
+125 | C2B | Bổ sung để được một khái niệm đúng theo quan điểm triết học mácxít: “[....] là mối liên hệ phổ biến, khách quan, bản chất, bền vững, tất yếu giữa các đối tượng và nhất định tác động khi có các điều kiện phù hợp.” | Quy luật | Vật chất | Ý thức | Chân lý | 0 | Khớp chính xác định nghĩa của phạm trù Quy luật.
+126 | C2B | Phạm trù “chất” và phạm trù “lượng” thì phạm trù nào dễ biến đổi? | Chất | Lượng | a và b đều đúng | a và b đều sai | 1 | Lượng thường xuyên biến đổi, còn chất mang tính tương đối ổn định.
+127 | C2B | Khái niệm nào mà ở đó, sự thay đổi về lượng của sự vật chưa đủ làm thay đổi về chất của sự vật? | Chất | Lượng | Độ | Điểm nút | 2 | Độ là giới hạn mà sự thay đổi về lượng chưa đủ làm thay đổi căn bản về chất.
+128 | C2B | Chọn phương án trả lời đúng về Chất? | Tính quy định khách quan vốn có của sự vật, hiện tượng | Thống nhất hữu cơ các thuộc tính, yếu tố tạo nên sự vật, hiện tượng làm cho sự vật, hiện tượng là nó mà không phải là sự vật, hiện tượng khác. | Đặc điểm cơ bản của chất là tương đối ổn định | Các phương án trên đều đúng | 3 | Cả ba phương án đều nêu đúng bản chất và đặc trưng ổn định tương đối của Chất.
+129 | C2B | Bước nhảy cục bộ là gì? | Làm thay đổi tất cả các mặt của sự vật | Chỉ làm thay đổi một số mặt, một số yếu tố, một số bộ phận | Làm sự vật thay đổi mau chóng | Không làm thay đổi sự vật | 1 | Chỉ làm thay đổi về chất ở một số mặt, yếu tố hoặc bộ phận của sự vật.
+130 | C2B | Chất của sự vật biểu hiện qua nhiều: | Thuộc tính | Độ | Điểm nút | Bước nhảy | 0 | Chất được tạo thành và bộc lộ ra ngoài thông qua các thuộc tính của sự vật.
+131 | C2B | Bước nhảy toàn bộ là gì? | Làm cho tất cả các mặt, các bộ phận, các yếu tố của sự vật, hiện tượng thay đổi | Chỉ làm thay đổi một số mặt, một số yếu tố, một số bộ phận | Làm sự vật thay đổi mau chóng | Tất cả các đáp án trên | 0 | Làm thay đổi về chất toàn bộ các mặt, các yếu tố và bộ phận cấu thành sự vật.
+132 | C2C | Sản xuất vật chất, hoạt động chính trị xã hội, hoạt động thực nghiệm khoa học là các loại hình của: | Nhận thức | Chân lý | Thực tiễn | Không có đáp án đúng | 2 | Đây là 3 hình thức cơ bản của hoạt động Thực tiễn.
+133 | C2B | Quy luật Thống nhất và đấu tranh của các mặt đối lập còn được gọi là: | Quy luật Lượng - Chất | Quy luật Mâu thuẫn | Quy luật Phủ định của phủ định | Quy luật chung | 1 | Tên gọi ngắn gọn quen thuộc của quy luật này là Quy luật Mâu thuẫn.
+134 | C2B | Quy luật Lượng - Chất có vị trí, vai trò là: | Chỉ ra tính chất và cách thức của sự phát triển | Chỉ ra nguyên nhân động lực của sự phát triển | Chỉ ra khuynh hướng của sự phát triển | Các phương án trên đều đúng | 0 | Chỉ ra cách thức và tính chất chung nhất của sự vận động, phát triển.
+135 | C2B | Quy luật Mâu thuẫn có vị trí, vai trò là: | Chỉ ra tính chất và cách thức của sự phát triển | Chỉ ra nguyên nhân động lực của sự phát triển - là hạt nhân của phép biện chứng duy vật | Chỉ ra khuynh hướng của sự phát triển | Chỉ ra mục tiêu của sự phát triển | 1 | Chỉ ra nguồn gốc, động lực bên trong của sự phát triển; là hạt nhân của phép biện chứng.
+136 | C2B | Quy luật Phủ định của phủ định có vị trí, vai trò: | Chỉ ra tính chất và cách thức của sự phát triển | Chỉ ra nguyên nhân động lực của sự phát triển | Chỉ ra khuynh hướng của sự phát triển | Các phương án trên đều đúng | 2 | Chỉ ra khuynh hướng phát triển tiến lên (theo đường xoáy ốc) của sự vật.
+137 | C2B | Trong phép biện chứng duy vật Mâu thuẫn biện chứng là gì? | Vừa thống nhất, vừa đấu tranh | Vừa loại trừ, vừa chuyển hóa lẫn nhau giữa các mặt đối lập | Sự tác động theo khuynh hướng phủ định sạch trơn | Cả a và b | 3 | Bao gồm cả hai tính chất vừa thống nhất, đấu tranh, vừa loại trừ và chuyển hóa lẫn nhau.
+138 | C2B | Căn cứ vào sự tồn tại và phát triển của toàn bộ sự vật, hiện tượng có mâu thuẫn: | Mâu thuẫn cơ bản; mâu thuẫn không cơ bản | Mâu thuẫn cơ bản | Mâu thuẫn không cơ bản | Không có mâu thuẫn | 0 | Chia thành hai loại tương ứng là mâu thuẫn cơ bản và mâu thuẫn không cơ bản.
+139 | C2C | Cảm giác, tri giác, biểu tượng là các hình thức của: | Chân lý | Nhận thức lý tính | Nhận thức cảm tính | Thực tiễn | 2 | Ba hình thức cơ bản của giai đoạn nhận thức cảm tính (trực quan sinh động).
+140 | C2B | Quan điểm triết học nào cho rằng: Sự vận động, phát triển của sự vật, hiện tượng là tự thân? | Quan điểm của CNDVBC | Quan điểm duy vật siêu hình | Quan điểm duy tâm khách quan | Quan điểm duy tâm chủ quan | 0 | Chủ nghĩa duy vật biện chứng khẳng định nguồn gốc vận động nằm ngay trong mâu thuẫn nội tại.
+141 | C2B | Phủ định biện chứng có tính chất gì? | Tính khách quan | Có tính kế thừa | Tính phổ biến; tính đa dạng, phong phú | Cả a, b, c | 3 | Hội đủ cả 4 tính chất: khách quan, kế thừa, phổ biến và đa dạng, phong phú.
+142 | C2B | Chỉ ra khuynh hướng tiến lên của sự vận động của sự vật, hiện tượng là quy luật gì? | Quy luật lượng chất | Quy luật phủ định của phủ định | Quy luật mâu thuẫn | Các phương án trên đều đúng | 1 | Quy luật phủ định của phủ định chỉ rõ khuynh hướng tiến lên theo hình xoáy ốc.
+143 | C2C | Nghi ngờ khả năng nhận thức của con người là quan điểm của? | Chủ nghĩa hoài nghi | Thuyết khả tri | Chủ nghĩa duy vật | Chủ nghĩa duy tâm | 0 | Chủ nghĩa hoài nghi đặt sự nghi ngờ làm nguyên tắc xem xét khả năng nhận thức.
+144 | C2C | Quan điểm Duy tâm khách quan cho rằng: Nhận thức là: | Phức hợp của cảm giác | Sự hồi tưởng lại của ý niệm | Sự phản ánh tái tạo lại hiện thực trong tư duy trên cơ sở thực tiễn | Sự phản ánh thế giới khách quan một cách máy móc | 1 | Đại diện như Platon coi nhận thức là sự hồi tưởng lại của linh hồn về thế giới ý niệm.
+145 | C2C | Quan điểm Duy tâm chủ quan cho rằng: Nhận thức là: | Phức hợp của cảm giác | Sự hồi tưởng lại của ý niệm | Sự phản ánh tái tạo lại hiện thực trong tư duy trên cơ sở thực tiễn | Sự phản ánh thế giới khách quan một cách máy móc | 0 | Đại diện như Béccơli coi đối tượng nhận thức chỉ là phức hợp các cảm giác chủ quan.
+146 | C2C | Quan điểm Duy vật siêu hình cho rằng: Nhận thức là: | Phức hợp của cảm giác | Sự hồi tưởng lại của ý niệm | Sự phản ánh thế giới khách quan một cách máy móc | Sự phản ánh tái tạo lại hiện thực trong tư duy trên cơ sở thực tiễn | 2 | Hiểu nhận thức là sự sao chép thụ động, giản đơn và máy móc thế giới bên ngoài.
+147 | C2C | Theo quan điểm của triết học Mác – Lênin. Thực tiễn là gì? | Toàn bộ những hoạt động vật chất – cảm tính | Có tính lịch sử - xã hội của con người | Nhằm cải tạo tự nhiên và xã hội phục vụ con người | Các phương án trên đều đúng | 3 | Ba phương án trên hợp lại thành định nghĩa đầy đủ về Thực tiễn.
+148 | C2C | Thực tiễn có các loại hình sau: | Sản xuất vật chất | Sản xuất vật chất / hoạt động chính trị xã hội | Sản xuất vật chất / hoạt động chính trị xã hội / Thực nghiệm khoa học | Hoạt động chính trị xã hội / Thực nghiệm khoa học | 2 | Gồm đủ 3 hình thức cơ bản: sản xuất vật chất, chính trị - xã hội và thực nghiệm khoa học.
+149 | C2C | Loại hình nào sau đây của Thực tiễn là cơ bản nhất? | Hoạt động sản xuất vật chất | Đấu tranh giai cấp | Thực nghiệm khoa học tự nhiên | Cách mạng xã hội | 0 | Sản xuất vật chất xuất hiện sớm nhất và là nền tảng quyết định các hoạt động khác.
+150 | C2C | Vai trò của thực tiễn đối với nhận thức? | Là động lực của nhận thức / là cơ sở của nhận thức | Là mục đích của nhận thức / là tiêu chuẩn kiểm tra nhận thức | Là cơ sở, động lực của nhận thức / là mục đích của nhận thức / là tiêu chuẩn của chân lý | Là cơ sở của nhận thức | 2 | Bao quát đầy đủ 4 vai trò: cơ sở, động lực, mục đích của nhận thức và tiêu chuẩn của chân lý.
+151 | C2C | Quá trình nhận thức gồm mấy giai đoạn? | Một giai đoạn | Hai giai đoạn | Ba giai đoạn | Bốn giai đoạn | 1 | Gồm 2 giai đoạn cơ bản: nhận thức cảm tính và nhận thức lý tính.
+152 | C2C | Các hình thức của nhận thức cảm tính là gì? | Cảm giác, tri giác | Tri giác, biểu tượng | Khái niệm, phán đoán, suy luận | Cảm giác, tri giác, biểu tượng | 3 | Gồm 3 hình thức từ thấp đến cao: cảm giác, tri giác và biểu tượng.
+153 | C2C | Giai đoạn sau của quá trình nhận thức là: | Nhận thức lý tính | Nhận thức cảm tính | Cả a và b đều đúng | Cả a và b đều sai | 0 | Nhận thức lý tính diễn ra sau và trên cơ sở tài liệu của nhận thức cảm tính.
+154 | C2C | Nhận thức lý tính là gì? | Giai đoạn cao của quá trình nhận thức, là sự phản ánh gián tiếp dựa trên những kết quả của nhận thức cảm tính | Có ba hình thức là: Khái niệm, phán đoán, suy luận | Kết quả của nhận thức là hình ảnh bên trong, bản chất của sự vật | Các phương án trên đều đúng | 3 | Cả ba phương án đều nêu đúng vị trí, hình thức và bản chất của giai đoạn này.
+155 | C2A | Tạo nên một khái niệm đúng bằng việc chọn đáp án “sự xuất hiện [........] và hình thành bộ óc con người có năng lực phản ánh hiện thực khách quan là nguồn gốc tự nhiên của ý thức”? | Con người | Lao động | Thượng đế | Thế giới | 0 | Con người cùng bộ óc có năng lực phản ánh thế giới khách quan tạo nên nguồn gốc tự nhiên của ý thức.
+156 | C2B | Mệnh đề nào dưới đây không phù hợp với quan điểm của triết học Mác – Lênin? | Nhiều khả năng chỉ sinh ra một hiện thực duy nhất. | Hiện thực luôn chứa khả năng mới. | Nhà doanh nghiệp kinh doanh bị thua lỗ do chưa tính hết được mọi khả năng bất lợi có thể xảy ra. | Để khả năng biến thành hiện thực không phải chỉ cần một điều kiện mà là tập hợp những điều kiện. | 0 | Sai vì cùng một tập hợp khả năng có thể dẫn đến nhiều hiện thực khác nhau tùy điều kiện cụ thể.
+157 | C2A | “Hình thức tồn tại của vật chất vận động xét về mặt độ dài diễn biến, sự kế tiếp của các quá trình” là biểu hiện của khái niệm nào? | Không gian | Thời gian | Vận động | Đứng im | 1 | Độ dài diễn biến và sự kế tiếp của các quá trình là định nghĩa của thời gian.
+158 | C2A | Quan điểm duy vật biện chứng cho rằng: | Vận động là thuộc tính cố hữu của vật chất | Vận động chỉ là sự dịch chuyển của các vật thể trong không gian | Vận động và đứng im tách rời nhau | Vận động là tương đối | 0 | Vận động gắn liền không thể tách rời và là thuộc tính cố hữu của vật chất.
+159 | C2A | Quan điểm duy vật biện chứng cho rằng: | Vận động là tương đối / đứng im là tuyệt đối | Vận động và đứng im tách rời nhau | Đứng im là tương đối / vận động là tuyệt đối | Đứng im là không vận động | 2 | Vận động là tuyệt đối, vĩnh viễn; đứng im chỉ là tương đối, tạm thời.
+160 | C2A | Theo quan điểm duy vật biện chứng, thời gian là: | Một hình thức tồn tại của vật chất vận động xét về mặt độ dài diễn biến | Tách rời vật chất | Có nhiều chiều | Có quảng tính | 0 | Hình thức tồn tại của vật chất vận động xét về mặt độ dài diễn biến, sự kế tiếp.
+161 | C2B | Lồng ghép để điền từ đúng vào câu sau: “[..........] tồn tại trong [.....] và thông qua cái riêng mà biểu hiện sự tồn tại của mình” | Cái riêng / cái chung | Cái chung / cái riêng | Cái chung / cái đơn nhất | Cái đơn nhất / cái riêng | 1 | Cái chung không tồn tại biệt lập mà tồn tại trong cái riêng và biểu hiện qua cái riêng.
+162 | C2B | Phép biện chứng thời cổ đại có đặc trưng nào sau đây: | Ngây thơ chất phác | Biện chứng của ý niệm tuyệt đối | Thống nhất giữa thế giới quan DVBC và phương pháp luận BCDV | Giản đơn, máy móc | 0 | Dựa chủ yếu vào quan sát trực tiếp, chưa có cơ sở khoa học thực nghiệm nên mang tính tự phát, chất phác.
+163 | C2B | Nội dung phép biện chứng duy vật bao gồm: | Hai nguyên lí cơ bản của phép biện chứng duy vật | Các cặp phạm trù cơ bản của phép biện chứng duy vật | Ba quy luật cơ bản của phép biện chứng duy vật | Cả a, b, c | 3 | Gồm đủ hệ thống 2 nguyên lý, 6 cặp phạm trù và 3 quy luật cơ bản.
+164 | C2A | Quan điểm triết học nào cho rằng vận động là tuyệt đối; đứng im là tương đối? | CNDV siêu hình | CNDV biện chứng | CNDT khách quan | CNDT chủ quan | 1 | Chủ nghĩa duy vật biện chứng giải quyết đúng mối quan hệ giữa vận động tuyệt đối và đứng im tương đối.
+165 | C2A | Kiến tạo để có một khái niệm đúng “Bản chất của thế giới là [.....] thế giới thống nhất ở tính vật chất”? | Khách quan | Tinh thần | Vật chất | Ý thức | 2 | Khẳng định thế giới có bản chất vật chất và thống nhất ở tính vật chất.
+166 | C2C | Nhận thức lý tính có những hình thức nào? | Cảm giác, tri giác, biểu tượng | Phán đoán / suy luận | Khái niệm / suy luận | Khái niệm / phán đoán / suy luận | 3 | Gồm 3 hình thức tư duy trừu tượng: khái niệm, phán đoán và suy luận.
+167 | C2C | Các tính chất của chân lý? | Tính khách quan; tính tương đối và tính tuyệt đối; tính cụ thể | Tính khách quan; tính toàn diện; tính lịch sử cụ thể | Tính khách quan, tính kế thừa | Không có đáp án nào đúng | 0 | Mọi chân lý đều có tính khách quan, tính tương đối - tuyệt đối và tính cụ thể.
+168 | C2A | Sử dụng cụm từ thích hợp để có nhận định đúng về mối quan hệ giữa vật chất và ý thức: “vật chất và ý thức có mối quan hệ [.....], trong đó vật chất quyết định ý thức, còn ý thức tác động tích cực trở lại vật chất”? | Song trùng | Biện chứng | Khách quan | Phụ thuộc | 1 | Thể hiện mối quan hệ tác động hai chiều (biện chứng) giữa vật chất và ý thức.
+169 | C2B | Chỉ ra cách thức chung nhất của sự vận động và phát triển là quy luật nào? | Quy luật phủ định của phủ định | Quy luật mâu thuẫn | Cả a và b | Quy luật lượng chất | 3 | Quy luật lượng - chất giải thích cách thức phát triển thông qua tích lũy lượng và bước nhảy về chất.
+170 | C2B | Quy luật từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại được trình bày bằng những khái niệm nào sau đây: | Mâu thuẫn, đối lập | Độ; điểm nút | Chất; lượng; độ; điểm nút; bước nhảy | Bước nhảy, kế thừa, đối lập, mâu thuẫn | 2 | Bao gồm đủ 5 khái niệm cốt lõi: chất, lượng, độ, điểm nút và bước nhảy.
+171 | C2B | Chỉ rõ đáp án đúng cho quan điểm: “[....] là khái niệm dùng để chỉ tính quy định vốn có của sự vật, hiện tượng về mặt quy mô, trình độ phát triển, các yếu tố biểu hiện ở số lượng các thuộc tính, ở tổng số các bộ phận, ở đại lượng, ở tốc độ và nhịp điệu vận động và phát triển của sự vật hiện tượng” | Chất | Độ | Lượng | Điểm nút | 2 | Định nghĩa chuẩn của phạm trù Lượng (quy mô, trình độ, tốc độ, nhịp điệu).
+172 | C2B | Quan điểm duy vật biện chứng cho rằng: | Tất nhiên đóng vai trò quyết định đối với sự phát triển của sự vật, hiện tượng. Ngẫu nhiên không có vai trò gì | Sự tồn tại của cái ngẫu nhiên phụ thuộc vào tất nhiên | Tất nhiên đóng vai trò chi phối sự phát triển, ngẫu nhiên có thể làm cho sự phát triển diễn ra nhanh hay chậm | Các phương án trên đều đúng | 2 | Tất nhiên chi phối hướng phát triển chính, còn ngẫu nhiên tác động làm quá trình diễn ra nhanh hoặc chậm.
+173 | C2B | Chủ nghĩa duy vật biện chứng quan niệm Nội dung là: | Dùng để chỉ tổng thể tất cả các mặt, yếu tố tạo nên sự vật | Phương thức tồn tại phát triển của sự vật | Hệ thống các mối liên hệ tương đối bền vững giữa các yếu tố tạo nên sự vật | Là cái bên ngoài của sự vật | 0 | Tổng thể tất cả các mặt, yếu tố, quá trình tạo nên sự vật.
+174 | C2B | Xác định mệnh đề sai theo quan điểm của triết học Mác – Lênin? | Không có cái chung thuần túy tồn tại ngoài cái riêng, cái chung tồn tại thông qua cái riêng. | Chỉ có cái tất nhiên mới có nguyên nhân, còn ngẫu nhiên không có nguyên nhân. | Cả cái tất nhiên và ngẫu nhiên đều mang tính khách quan. | Tất nhiên và ngẫu nhiên có thể chuyển hoá cho nhau trong những điều kiện nhất định. | 1 | Sai vì cả tất nhiên lẫn ngẫu nhiên đều có nguyên nhân (chỉ khác là nguyên nhân bên trong hay bên ngoài).
+175 | C2A | Chọn từ thích hợp để có một khái niệm đúng “Bản chất của [......] là hình ảnh chủ quan của thế giới khách quan, là quá trình phản ánh tích cực, sáng tạo hiện thực khách quan của óc người”? | Khách quan | Tinh thần | Vật chất | Ý thức | 3 | Đây là định nghĩa chuẩn về bản chất của ý thức.
+176 | C2B | Quan niệm “Cái răng, cái tóc là góc con người” phù hợp với quan điểm nào sau đây: | Coi trọng hình thức | Coi trọng nội dung | Coi trọng cả nội dung lẫn hình thức | Đề cao hình thức | 2 | Hình thức bên ngoài phản ánh một phần nội dung bên trong nên cần coi trọng cả hai (lưu ý: không chọn A/D vì mang nghĩa phiến diện).
+177 | C2B | Xác định quan niệm sai về phủ định biện chứng | Phủ định có tính kế thừa | Phủ định là chấm dứt sự phát triển | Phủ định đồng thời cũng là khẳng định | Phủ định có tính khách quan, phổ biến | 1 | Sai vì phủ định biện chứng mở đường cho cái mới ra đời, không chấm dứt sự phát triển.
+178 | C2A | Phương thức tồn tại của vật chất là: | Vận động | Đứng im | Không gian | Thời gian | 0 | Vận động là phương thức tồn tại (còn không gian và thời gian là hình thức tồn tại).
+179 | C2A | Vật chất có những phương thức và hình thức tồn tại nào? | Vận động | Vận động, không gian và thời gian | Không gian, thời gian | Thời gian | 1 | Kết hợp cả phương thức tồn tại (vận động) và hình thức tồn tại (không gian, thời gian).
+180 | C2B | Chọn đáp án sai. Trong hoạt động thực tế: | Thay đổi chất của sự vật trên cơ sở tích luỹ về lượng | Phải kiên quyết thực hiện bước nhảy khi đã tới điểm nút | Phải chống tư tưởng rụt rè, bảo thủ | Không cần tích luỹ về lượng mà có thể thay đổi luôn chất của sự vật | 3 | Sai vì bỏ qua tích lũy về lượng để thay đổi chất ngay là sai lầm chủ quan, nóng vội.
+181 | C2B | Lựa chọn đáp án đúng. Đấu tranh giữa các mặt đối lập là: | Tương đối | Tuyệt đối | Không có cái gì là tuyệt đối cả | Chỉ tuyệt đối khi đặt nó trong trường hợp cụ thể | 1 | Đấu tranh giữa các mặt đối lập diễn ra thường xuyên, không ngừng nên mang tính tuyệt đối.
+182 | C2B | Chọn đáp án đúng. Cách mạng tháng 8/1945 ở Việt Nam là bước nhảy nào sau đây? | Toàn bộ, dần dần | Nhỏ, cục bộ | Toàn bộ, đột biến | Lớn, đột biến | 2 | Làm thay đổi căn bản toàn bộ chế độ xã hội trong thời gian rất ngắn nên là bước nhảy toàn bộ, đột biến.
+183 | C2B | Quan niệm: “Con nhà tông chẳng giống lông cũng giống cánh” phù hợp với phương án nào dưới đây: | Quy luật lượng chất | Quy luật mâu thuẫn | Quy luật phủ định của phủ định | Quy luật xã hội | 2 | Minh họa rõ tính kế thừa trong quy luật phủ định của phủ định.
+184 | C2C | Chọn câu trả lời sai. Mọi chân lý đều có tính chất: | Khách quan | Tương đối | Tuyệt đối | Trừu tượng | 3 | Sai vì chân lý luôn mang tính cụ thể, gắn với điều kiện và hoàn cảnh xác định.
+185 | C2B | Lựa chọn câu trả lời đúng theo quan điểm của chủ nghĩa duy vật biện chứng | Mối liên hệ chỉ diễn ra giữa các sự vật với nhau, còn trong bản thân sự vật không có mối liên hệ | Mối liên hệ của sự vật chỉ do ý chí của con người tạo ra, còn bản thân sự vật không có mối liên hệ. | Mối liên hệ của sự vật không chỉ diễn ra giữa các sự vật mà còn diễn ra ngay trong bản thân sự vật | Tất cả các đáp án trên | 2 | Mối liên hệ phổ biến tồn tại cả giữa các sự vật với nhau lẫn giữa các yếu tố bên trong sự vật.
+186 | C2B | Chọn câu trả lời đúng theo quan điểm của triết học Mác – Lênin | Phát triển của sự vật không có tính kế thừa | Phát triển của sự vật có tính kế thừa, nhưng đó là sự kế thừa nguyên xi cái cũ hoặc lắp ghép từ cái cũ sang cái mới một cách máy móc về mặt hình thức | Phát triển của sự vật có tính kế thừa, nhưng trên cơ sở có phê phán, chọn lọc, cải tạo và phát triển | Phát triển của sự vật có tính kế thừa, nhưng là quá trình bằng phẳng liên tục theo đường thẳng đứng. | 2 | Kế thừa biện chứng luôn có chọn lọc, phê phán và cải biến chứ không giữ nguyên xi.
+187 | C2B | Xác định câu trả lời đúng theo quan điểm của triết học Mác – Lênin | Nguồn gốc của sự phát triển là ở bên ngoài sự vật | Nguồn gốc của sự phát triển là do mâu thuẫn bên trong của sự vật quy định | Nguồn gốc của sự phát triển là do ý thức, tinh thần của con người quy định | Nguồn gốc của sự phát triển là do “Ý niệm” quy định | 1 | Nguồn gốc và động lực sâu xa của sự phát triển là việc giải quyết mâu thuẫn nội tại.
+188 | C2A | Câu nói “Người vô lo, vô nghĩ trẻ lâu” thể hiện: | Ý thức tác động tới vật chất | Vật chất có trước và quyết định ý thức | Cả a và b | Cả vật chất và ý thức đều không có tác động. | 0 | Trạng thái tâm lý, tinh thần (ý thức) tác động tích cực trở lại sức khỏe cơ thể (vật chất).
+189 | C2B | Quan điểm nào cho rằng: Phát triển chỉ là sự tăng lên hoặc giảm đi về mặt lượng, chỉ là sự tuần hoàn, lặp đi lặp lại mà không có thay đổi về chất, không có sự ra đời của sự vật, hiện tượng mới? | Quan điểm của chủ nghĩa duy tâm | Quan điểm siêu hình | Quan điểm duy vật biện chứng | Cả a và c | 1 | Quan điểm siêu hình chỉ nhìn nhận sự biến đổi đơn thuần về lượng, tuần hoàn, không sinh ra chất mới.
+190 | C2A | Chọn đáp án đúng nhất. Khi con tàu đậu trên ga thì con tàu ở trạng thái nào? | Vận động. | Không vận động. | Vừa vận động, vừa đứng im. | Đứng im. | 2 | Đứng im tương đối so với nhà ga nhưng vẫn vận động tuyệt đối cùng Trái Đất và trong cấu trúc nội tại.
+191 | C2C | Học thuyết phủ nhận khả năng nhận thức của con người là học thuyết nào? | Khả tri luận | Bất khả tri | Hoài nghi luận | Tất cả các đáp án trên | 1 | Bất khả tri luận phủ nhận khả năng con người nhận thức được bản chất thế giới.
+192 | C2B | Theo quan điểm của chủ nghĩa duy vật biện chứng, luận điểm nào sau đây là sai: | Phủ định biện chứng phụ thuộc vào ý thức của con người | Phủ định biện chứng là kết quả giải quyết mâu thuẫn bên trong sự vật | Phủ định biện chứng có tính khách quan | Phủ định biện chứng có tính kế thừa | 0 | Sai vì phủ định biện chứng mang tính khách quan, do mâu thuẫn nội tại của sự vật quy định.
+193 | C2B | Cái cũ không bị xoá bỏ hoàn toàn mà được bảo tồn trong cái mới dưới dạng cải biến đi, đó là tính chất gì của phủ định biện chứng? | Tính khách quan | Tính kế thừa | Tính phức tạp | Tính chu kỳ | 1 | Gạn lọc, giữ lại và cải biến các yếu tố tích cực của cái cũ là tính kế thừa.
+194 | C3 | Theo quan điểm duy vật lịch sử, nhân tố quyết định sự tồn tại và phát triển của xã hội là: | Sản xuất tinh thần | Sản xuất vật chất | Điều kiện tự nhiên – địa lý | Dân số và mật độ dân số | 1 | Sản xuất vật chất tạo ra tư liệu sinh hoạt và là cơ sở quyết định mọi mặt đời sống xã hội.
+195 | C3 | Sản xuất xã hội bao gồm những phương diện nào? | Sản xuất vật chất và sản xuất tinh thần | Sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người | Sản xuất vật chất và sản xuất ra bản thân con người | Sản xuất công nghiệp và sản xuất nông nghiệp | 1 | Gồm đủ 3 phương diện: sản xuất vật chất, sản xuất tinh thần và sản xuất ra bản thân con người.
+196 | C3 | Phương thức sản xuất là sự thống nhất giữa: | Lực lượng sản xuất và quan hệ sản xuất tương ứng | Cơ sở hạ tầng và kiến trúc thượng tầng | Tồn tại xã hội và ý thức xã hội | Người lao động và tư liệu sản xuất | 0 | Hai mặt thống nhất biện chứng tạo nên phương thức sản xuất là lực lượng sản xuất và quan hệ sản xuất.
+197 | C3 | Lực lượng sản xuất biểu hiện mối quan hệ giữa: | Người với người trong sản xuất | Con người với tự nhiên | Giai cấp với giai cấp | Cá nhân với xã hội | 1 | Phản ánh năng lực thực tiễn của con người trong quá trình chinh phục, cải biến tự nhiên.
+198 | C3 | Lực lượng sản xuất bao gồm: | Người lao động và tư liệu sản xuất | Công cụ lao động và đối tượng lao động | Tư liệu lao động và đối tượng lao động | Quan hệ sở hữu và quan hệ quản lý | 0 | Cấu trúc cơ bản gồm hai nhân tố chính là người lao động và tư liệu sản xuất.
+199 | C3 | Trong các yếu tố của lực lượng sản xuất, yếu tố nào giữ vai trò hàng đầu, quyết định? | Công cụ lao động | Đối tượng lao động | Người lao động | Phương tiện lao động | 2 | Người lao động trực tiếp sáng tạo, sử dụng công cụ và quyết định hiệu quả quá trình sản xuất.
+200 | C3 | Yếu tố “động nhất, cách mạng nhất” của lực lượng sản xuất là: | Người lao động | Công cụ lao động | Đối tượng lao động | Phương tiện lao động | 1 | Công cụ lao động luôn được con người cải tiến không ngừng, thúc đẩy năng suất và biến đổi xã hội.
+201 | C3 | Tư liệu sản xuất gồm: | Công cụ lao động và người lao động | Tư liệu lao động và đối tượng lao động | Đối tượng lao động và người lao động | Công cụ lao động và khoa học | 1 | Gồm hai bộ phận là tư liệu lao động (công cụ, phương tiện) và đối tượng lao động.
+202 | C3 | Quan hệ sản xuất gồm những mặt nào? | Quan hệ sở hữu, quan hệ tổ chức quản lý, quan hệ phân phối | Quan hệ chính trị, kinh tế, văn hóa | Quan hệ sở hữu và quan hệ chính trị | Quan hệ giữa con người với tự nhiên | 0 | Ba mặt hợp thành: sở hữu tư liệu sản xuất, tổ chức quản lý và phân phối sản phẩm.
+203 | C3 | Trong quan hệ sản xuất, quan hệ nào giữ vai trò quyết định? | Quan hệ tổ chức, quản lý sản xuất | Quan hệ phân phối sản phẩm | Quan hệ sở hữu về tư liệu sản xuất | Quan hệ trao đổi | 2 | Sở hữu tư liệu sản xuất quyết định địa vị quản lý và cách thức phân phối.
+204 | C3 | Trong phương thức sản xuất, lực lượng sản xuất và quan hệ sản xuất quan hệ với nhau như thế nào? | Quan hệ sản xuất quyết định lực lượng sản xuất | Lực lượng sản xuất quyết định quan hệ sản xuất, quan hệ sản xuất tác động trở lại lực lượng sản xuất | Hai yếu tố độc lập, không tác động lẫn nhau | Lực lượng sản xuất và quan hệ sản xuất quyết định lẫn nhau ngang nhau | 1 | Lực lượng sản xuất quyết định quan hệ sản xuất; quan hệ sản xuất tác động ngược lại.
+205 | C3 | Trong phương thức sản xuất, yếu tố nào là nội dung, yếu tố nào là hình thức? | Quan hệ sản xuất là nội dung, lực lượng sản xuất là hình thức | Lực lượng sản xuất là nội dung, quan hệ sản xuất là hình thức | Cả hai đều là nội dung | Cả hai đều là hình thức | 1 | Lực lượng sản xuất là nội dung vật chất, còn quan hệ sản xuất là hình thức xã hội.
+206 | C3 | Quan hệ sản xuất “vượt trước” trình độ phát triển của lực lượng sản xuất sẽ: | Thúc đẩy mạnh mẽ lực lượng sản xuất | Không ảnh hưởng gì | Kìm hãm sự phát triển của lực lượng sản xuất | Làm lực lượng sản xuất phát triển nhảy vọt | 2 | Vượt trước giả tạo hay lạc hậu hơn đều gây mất phù hợp và kìm hãm lực lượng sản xuất.
+207 | C3 | Câu “Cái cối xay quay bằng tay đưa lại xã hội có lãnh chúa, cái cối xay chạy bằng hơi nước đưa lại xã hội có nhà tư bản công nghiệp” là của ai? | Ph.Ăngghen | C.Mác | V.I.Lênin | Hồ Chí Minh | 1 | Luận điểm nổi tiếng của C. Mác trong tác phẩm Sự khốn cùng của triết học.
+208 | C3 | Ở Việt Nam, mô hình kinh tế thị trường định hướng xã hội chủ nghĩa là sự vận dụng quy luật nào? | Quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất | Quy luật giá trị | Quy luật cung – cầu | Quy luật phủ định của phủ định | 0 | Vận dụng sáng tạo quy luật quan hệ sản xuất phù hợp với trình độ lực lượng sản xuất.
+209 | C3 | Cơ sở hạ tầng là: | Hệ thống giao thông, điện, nước của xã hội | Toàn bộ những quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội | Toàn bộ lực lượng sản xuất của xã hội | Toàn bộ các thiết chế chính trị | 1 | Tổng thể các quan hệ sản xuất hợp thành cơ cấu kinh tế của một xã hội nhất định.
+210 | C3 | Cấu trúc của cơ sở hạ tầng gồm: | Quan hệ sản xuất thống trị, quan hệ sản xuất tàn dư, quan hệ sản xuất mầm mống | Lực lượng sản xuất và quan hệ sản xuất | Nhà nước và pháp luật | Kinh tế nhà nước và kinh tế tư nhân | 0 | Ba loại quan hệ sản xuất cùng tồn tại: thống trị, tàn dư và mầm mống.
+211 | C3 | Kiến trúc thượng tầng bao gồm: | Toàn bộ quan hệ sản xuất | Các quan điểm, tư tưởng xã hội cùng các thiết chế tương ứng | Lực lượng sản xuất và khoa học | Điều kiện tự nhiên và dân số | 1 | Hệ thống các quan điểm tư tưởng xã hội cùng những thiết chế chính trị - xã hội tương ứng.
+212 | C3 | Bộ phận có quyền lực mạnh nhất trong kiến trúc thượng tầng của xã hội có giai cấp là: | Đảng phái | Giáo hội | Nhà nước | Các đoàn thể xã hội | 2 | Nhà nước nắm bộ máy cưỡng chế và pháp luật, trực tiếp bảo vệ giai cấp thống trị.
+213 | C3 | Theo quan điểm duy vật lịch sử, mối quan hệ giữa cơ sở hạ tầng và kiến trúc thượng tầng là: | Kiến trúc thượng tầng quyết định cơ sở hạ tầng | Cơ sở hạ tầng quyết định kiến trúc thượng tầng, kiến trúc thượng tầng tác động trở lại cơ sở hạ tầng | Hai yếu tố không liên quan | Chỉ có tác động một chiều từ kiến trúc thượng tầng | 1 | Cơ sở hạ tầng quyết định kiến trúc thượng tầng, và kiến trúc thượng tầng tác động trở lại.
+214 | C3 | “Chính trị là sự biểu hiện tập trung của kinh tế” là luận điểm của: | C.Mác | Ph.Ăngghen | V.I.Lênin | Hồ Chí Minh | 2 | Luận điểm kinh điển của V.I. Lênin về mối quan hệ giữa kinh tế và chính trị.
+215 | C3 | Hình thái kinh tế – xã hội là phạm trù dùng để chỉ: | Xã hội ở từng nấc thang lịch sử với một kiểu quan hệ sản xuất đặc trưng, phù hợp với một trình độ nhất định của lực lượng sản xuất và một kiến trúc thượng tầng tương ứng | Toàn bộ đời sống tinh thần của xã hội | Một quốc gia cụ thể | Một nền văn minh | 0 | Chỉ xã hội ở từng nấc thang lịch sử với đủ ba mặt: LLSX, QHSX đặc trưng và KTTT tương ứng.
+216 | C3 | Kết cấu của một hình thái kinh tế – xã hội gồm ba yếu tố cơ bản: | Lực lượng sản xuất, quan hệ sản xuất, kiến trúc thượng tầng | Kinh tế, chính trị, văn hóa | Giai cấp, dân tộc, nhân loại | Tồn tại xã hội, ý thức xã hội, con người | 0 | Ba yếu tố nền tảng là lực lượng sản xuất, quan hệ sản xuất và kiến trúc thượng tầng.
+217 | C3 | Tiêu chuẩn khách quan để phân biệt bản chất của các chế độ xã hội khác nhau là: | Lực lượng sản xuất | Quan hệ sản xuất | Kiến trúc thượng tầng | Trình độ khoa học | 1 | Kiểu quan hệ sản xuất đặc trưng quy định bản chất riêng của mỗi chế độ xã hội.
+218 | C3 | “Tôi coi sự phát triển của những hình thái kinh tế – xã hội là một quá trình lịch sử – tự nhiên” là câu nói của: | Ph.Ăngghen | V.I.Lênin | C.Mác | Hêghen | 2 | Khẳng định của C. Mác về tính quy luật khách quan trong tiến trình lịch sử.
+219 | C3 | Con đường đi lên chủ nghĩa xã hội của Việt Nam là: | Quá độ lên CNXH qua chế độ tư bản chủ nghĩa | Quá độ lên CNXH bỏ qua chế độ tư bản chủ nghĩa | Phát triển tuần tự qua đủ các hình thái | Quay lại chế độ phong kiến | 1 | Việt Nam thực hiện thời kỳ quá độ lên CNXH bỏ qua chế độ tư bản chủ nghĩa.
+220 | C3 | “Bỏ qua chế độ tư bản chủ nghĩa” ở Việt Nam được hiểu là: | Bỏ qua mọi thành tựu của chủ nghĩa tư bản | Bỏ qua việc xác lập vị trí thống trị của quan hệ sản xuất và kiến trúc thượng tầng tư bản chủ nghĩa, nhưng tiếp thu thành tựu nhân loại | Không phát triển kinh tế thị trường | Không phát triển lực lượng sản xuất | 1 | Bỏ qua địa vị thống trị của QHSX và KTTT tư bản nhưng kế thừa các thành tựu khoa học, kinh tế.
+221 | C3 | Định nghĩa khoa học về giai cấp được V.I.Lênin nêu trong tác phẩm nào? | Nhà nước và cách mạng | Sáng kiến vĩ đại | Làm gì? | Chủ nghĩa duy vật và chủ nghĩa kinh nghiệm phê phán | 1 | Nêu trong tác phẩm Sáng kiến vĩ đại (năm 1919).
+222 | C3 | Dấu hiệu cơ bản nhất để phân biệt các giai cấp là: | Thu nhập cao hay thấp | Nghề nghiệp | Quan hệ đối với tư liệu sản xuất | Trình độ học vấn | 2 | Quan hệ sở hữu đối với tư liệu sản xuất là tiêu chí gốc quyết định các dấu hiệu còn lại.
+223 | C3 | Nguồn gốc trực tiếp của sự ra đời giai cấp là: | Sự phát triển của lực lượng sản xuất | Chế độ tư hữu về tư liệu sản xuất | Chiến tranh giữa các bộ lạc | Sự phân công lao động | 1 | Chế độ tư hữu về tư liệu sản xuất trực tiếp phân hóa xã hội thành các giai cấp đối lập.
+224 | C3 | Nguồn gốc sâu xa của sự ra đời giai cấp là: | Sự phát triển của lực lượng sản xuất làm xuất hiện “của dư” | Ý muốn của thủ lĩnh bộ lạc | Sự khác biệt về năng lực cá nhân | Tôn giáo | 0 | Lực lượng sản xuất phát triển tạo ra "của dư" làm tiền đề hình thành chế độ tư hữu.
+225 | C3 | Xã hội có giai cấp đầu tiên trong lịch sử là: | Xã hội phong kiến | Xã hội chiếm hữu nô lệ | Xã hội tư bản chủ nghĩa | Xã hội cộng sản nguyên thủy | 1 | Xuất hiện sau khi chế độ công xã nguyên thủy tan rã (chủ nô và nô lệ).
+226 | C3 | Kết cấu xã hội – giai cấp gồm: | Giai cấp cơ bản, giai cấp không cơ bản và các tầng lớp trung gian | Chỉ có hai giai cấp đối kháng | Giai cấp thống trị và nhà nước | Các dân tộc trong một quốc gia | 0 | Gồm hai giai cấp cơ bản, các giai cấp không cơ bản và các tầng lớp trung gian.
+227 | C3 | Câu “Lịch sử tất cả các xã hội tồn tại từ trước đến ngày nay chỉ là lịch sử đấu tranh giai cấp” trích từ tác phẩm nào? | Tư bản | Tuyên ngôn của Đảng Cộng sản | Hệ tư tưởng Đức | Chống Đuyrinh | 1 | Trích từ Tuyên ngôn của Đảng Cộng sản (1848) của C. Mác và Ph. Ăngghen.
+228 | C3 | Trong xã hội có giai cấp, đấu tranh giai cấp là: | Động lực trực tiếp, quan trọng của lịch sử | Nguyên nhân làm xã hội trì trệ | Hiện tượng ngẫu nhiên | Không có vai trò gì | 0 | Là động lực trực tiếp và quan trọng thúc đẩy sự phát triển của xã hội có giai cấp.
+229 | C3 | Khi chưa có chính quyền, hình thức đấu tranh cao nhất của giai cấp vô sản là: | Đấu tranh kinh tế | Đấu tranh tư tưởng | Đấu tranh chính trị | Đấu tranh văn hóa | 2 | Đấu tranh chính trị giữ vai trò cao nhất nhằm mục tiêu giành chính quyền về tay giai cấp vô sản.
+230 | C3 | Hình thức cộng đồng người phát triển cao nhất từ trước đến nay là: | Thị tộc | Bộ lạc | Bộ tộc | Dân tộc | 3 | Tiến trình phát triển các cộng đồng người: thị tộc → bộ lạc → bộ tộc → dân tộc.
+231 | C3 | Hình thức cộng đồng người sớm nhất trong lịch sử là: | Thị tộc | Bộ lạc | Bộ tộc | Dân tộc | 0 | Thị tộc là hình thức tổ chức cộng đồng đầu tiên gắn với quan hệ huyết thống.
+232 | C3 | Đặc trưng nào sau đây KHÔNG phải là đặc trưng của dân tộc? | Cộng đồng ổn định trên một lãnh thổ thống nhất | Cộng đồng thống nhất về ngôn ngữ | Cộng đồng cùng huyết thống | Cộng đồng thống nhất về kinh tế | 2 | Cùng huyết thống là đặc trưng của thị tộc, bộ lạc; dân tộc có thể gồm nhiều nguồn gốc huyết thống.
+233 | C3 | Sự hình thành dân tộc Việt Nam có đặc điểm: | Gắn với sự ra đời của chủ nghĩa tư bản | Hình thành rất sớm, gắn với nhu cầu dựng nước và giữ nước | Hình thành từ sự đồng hóa các dân tộc châu Âu | Hình thành sau Cách mạng Tháng Tám 1945 | 1 | Hình thành rất sớm trước CNTB do yêu cầu cấp bách của trị thủy, dựng nước và chống ngoại xâm.
+234 | C3 | Theo quan điểm mácxít, giai cấp và dân tộc có quan hệ: | Giai cấp quyết định khuynh hướng phát triển và tính chất của dân tộc | Dân tộc quyết định hoàn toàn giai cấp | Không có quan hệ với nhau | Dân tộc và giai cấp đồng nhất | 0 | Quan hệ giai cấp quyết định bản chất và khuynh hướng vận động của dân tộc.
+235 | C3 | Nguyên nhân sâu xa dẫn đến sự ra đời của nhà nước là: | Mâu thuẫn giai cấp không thể điều hòa | Sự phát triển của lực lượng sản xuất dẫn đến dư thừa tương đối của cải và chế độ tư hữu | Ý chí của thượng đế | Khế ước xã hội | 1 | Sự phát triển của LLSX tạo của dư và chế độ tư hữu là nguồn gốc kinh tế sâu xa.
+236 | C3 | Nguyên nhân trực tiếp dẫn đến sự ra đời của nhà nước là: | Mâu thuẫn giai cấp gay gắt không thể điều hòa được | Sự phát triển của khoa học | Nhu cầu trị thủy | Sự xuất hiện của chữ viết | 0 | Mâu thuẫn giai cấp gay gắt đến mức không thể điều hòa buộc giai cấp thống trị lập ra nhà nước.
+237 | C3 | Về bản chất, nhà nước là: | Cơ quan đứng trên các giai cấp | Công cụ quyền lực chính trị của giai cấp thống trị về kinh tế | Tổ chức tự quản của nhân dân | Sự thực hiện ý niệm tuyệt đối | 1 | Là công cụ chuyên chính, tổ chức quyền lực chính trị của giai cấp nắm quyền thống trị kinh tế.
+238 | C3 | Đặc trưng nào sau đây là đặc trưng của nhà nước? | Quản lý dân cư theo huyết thống | Quản lý dân cư theo lãnh thổ | Không có bộ máy cưỡng chế | Không thu thuế | 1 | Quản lý cư dân theo đơn vị hành chính lãnh thổ (cùng với bộ máy cưỡng chế và hệ thống thuế).
+239 | C3 | Kiểu nhà nước được xác định căn cứ vào: | Cách tổ chức quyền lực | Bản chất giai cấp, gắn với hình thái kinh tế – xã hội | Số lượng dân cư | Diện tích lãnh thổ | 1 | Phân loại theo bản chất giai cấp thống trị gắn với từng hình thái kinh tế - xã hội.
+240 | C3 | Bản chất của Nhà nước pháp quyền xã hội chủ nghĩa Việt Nam là: | Nhà nước của giai cấp tư sản | Nhà nước của nhân dân, do nhân dân, vì nhân dân, do Đảng Cộng sản Việt Nam lãnh đạo | Nhà nước đứng trên mọi giai cấp | Nhà nước của riêng giai cấp nông dân | 1 | Nhà nước của nhân dân, do nhân dân, vì nhân dân, đặt dưới sự lãnh đạo của Đảng Cộng sản Việt Nam.
+241 | C3 | Nguồn gốc sâu xa của cách mạng xã hội là: | Mâu thuẫn giữa lực lượng sản xuất tiến bộ với quan hệ sản xuất lỗi thời | Mâu thuẫn giữa các dân tộc | Ý muốn của lãnh tụ | Khủng hoảng tôn giáo | 0 | Bắt nguồn từ mâu thuẫn kinh tế giữa lực lượng sản xuất tiến bộ với quan hệ sản xuất lỗi thời.
+242 | C3 | Vấn đề cơ bản của mọi cuộc cách mạng xã hội là: | Vấn đề ruộng đất | Vấn đề chính quyền nhà nước | Vấn đề tôn giáo | Vấn đề văn hóa | 1 | Chuyển giao chính quyền nhà nước từ giai cấp lỗi thời sang tay giai cấp tiến bộ.
+243 | C3 | Sự thay đổi dần dần, từng bộ phận của đời sống xã hội, không làm thay đổi bản chất chế độ xã hội được gọi là: | Cách mạng xã hội | Tiến hóa xã hội | Đảo chính | Bước nhảy toàn bộ | 1 | Tiến hóa xã hội là biến đổi tiệm tiến về lượng, không làm thay đổi căn bản chế độ xã hội.
+244 | C3 | Ba dấu hiệu của tình thế cách mạng được V.I.Lênin nêu trong tác phẩm nào? | Sự phá sản của Quốc tế II | Sáng kiến vĩ đại | Nhà nước và cách mạng | Bút ký triết học | 0 | Trình bày trong tác phẩm Sự phá sản của Quốc tế II (năm 1915).
+245 | C3 | Tồn tại xã hội là: | Toàn bộ đời sống tinh thần của xã hội | Toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của xã hội | Các thiết chế chính trị | Các quan điểm tư tưởng | 1 | Chỉ toàn bộ sinh hoạt vật chất và những điều kiện sinh hoạt vật chất của đời sống xã hội.
+246 | C3 | Trong các yếu tố của tồn tại xã hội, yếu tố cơ bản nhất là: | Điều kiện tự nhiên – địa lý | Dân số và mật độ dân số | Phương thức sản xuất vật chất | Khí hậu | 2 | Phương thức sản xuất vật chất giữ vai trò cơ bản nhất (bên cạnh điều kiện tự nhiên và dân số).
+247 | C3 | Theo trình độ phản ánh, ý thức xã hội được chia thành: | Tâm lý xã hội và hệ tư tưởng | Ý thức thông thường và ý thức lý luận | Ý thức chính trị và ý thức pháp quyền | Ý thức cá nhân và ý thức tập thể | 1 | Phân theo trình độ phản ánh gồm ý thức thông thường và ý thức lý luận (lưu ý: phương án A thuộc tiêu chí phương thức phản ánh, một số bộ đề cũ có thể chọn A).
+248 | C3 | Ý thức xã hội thường lạc hậu hơn tồn tại xã hội vì: | Tồn tại xã hội biến đổi nhanh hơn khả năng phản ánh, do sức ỳ của thói quen, tập quán và sự níu kéo của lực lượng lạc hậu | Ý thức xã hội không phản ánh tồn tại xã hội | Ý thức xã hội luôn đi trước tồn tại xã hội | Tồn tại xã hội không thay đổi | 0 | Do tốc độ biến đổi nhanh của thực tiễn, sức ỳ tập quán và sự níu kéo lợi ích của lực lượng bảo thủ.
+249 | C3 | Trong tác phẩm Luận cương về Phoiơbắc, C.Mác khẳng định: “Trong tính hiện thực của nó, bản chất con người là [....]” | Tổng hòa những quan hệ xã hội | Lý trí | Bản năng sinh học | Tổng số các cá nhân | 0 | Luận điểm nổi tiếng khẳng định bản chất xã hội của con người là tổng hòa các quan hệ xã hội.
+250 | C3 | Theo chủ nghĩa duy vật lịch sử, lực lượng sáng tạo chân chính ra lịch sử là: | Các vĩ nhân | Lãnh tụ | Quần chúng nhân dân | Thần thánh | 2 | Quần chúng nhân dân là chủ thể sản xuất vật chất, sáng tạo văn hóa và là động lực mọi cuộc cách mạng.
+  </script>
+
+  <!-- ==================== APPLICATION LOGIC ==================== -->
+  <script>
+    // =========================================================================
+    // 1. CONSTANTS & DATA PARSING
+    // =========================================================================
+    const STORAGE_KEY = 'mln_study_state_v1';
+    const LETTERS = ['A', 'B', 'C', 'D'];
+
+    const TOPICS = {
+      C1:  { code: 'C1',  name: 'Chương 1: Khái luận Triết học & Triết học Mác – Lênin', short: 'Chương 1: Khái luận', color: 'indigo' },
+      C2A: { code: 'C2A', name: 'Chương 2A: Vật chất và Ý thức', short: 'Chương 2A: Vật chất & Ý thức', color: 'sky' },
+      C2B: { code: 'C2B', name: 'Chương 2B: Phép biện chứng duy vật', short: 'Chương 2B: Phép biện chứng', color: 'violet' },
+      C2C: { code: 'C2C', name: 'Chương 2C: Lý luận nhận thức', short: 'Chương 2C: Lý luận nhận thức', color: 'emerald' },
+      C3:  { code: 'C3',  name: 'Chương 3: Chủ nghĩa duy vật lịch sử', short: 'Chương 3: CNDV Lịch sử', color: 'amber' }
+    };
+
+    const CONFUSING_PAIRS = [
+      { pair: 'Câu 20 – Câu 21', diff: 'Hỏi "sáng lập VÀ phát triển" vs chỉ hỏi "sáng lập"', ans: '20-A (Mác, Ăngghen, Lênin) | 21-D (Mác, Ăngghen)' },
+      { pair: 'Câu 27 – Câu 29', diff: 'Tiền đề của "chủ nghĩa Mác" vs của "triết học Mác"', ans: '27-C (Đức, Anh, Pháp) | 29-B (Chỉ cổ điển Đức)' },
+      { pair: 'Câu 76 – Câu 178', diff: '"Hình thức" tồn tại vs "Phương thức" tồn tại của vật chất', ans: '76-A (Không gian, thời gian) | 178-A (Vận động)' },
+      { pair: 'Câu 199 – Câu 200', diff: 'Yếu tố "hàng đầu, quyết định" vs "động nhất, cách mạng nhất" trong LLSX', ans: '199-C (Người lao động) | 200-B (Công cụ lao động)' },
+      { pair: 'Câu 223–224 & 235–236', diff: 'Nguồn gốc "sâu xa" vs "trực tiếp" của giai cấp và nhà nước', ans: 'Sâu xa: LLSX phát triển | Trực tiếp: Tư hữu (giai cấp) & Mâu thuẫn không thể điều hòa (nhà nước)' }
+    ];
+
+    const ESSAYS = [
+      {
+        id: 'essay_1',
+        title: '1. Mối quan hệ biện chứng giữa vật chất và ý thức',
+        prompt: 'Phân tích mối quan hệ biện chứng giữa vật chất và ý thức. Rút ra ý nghĩa phương pháp luận và liên hệ thực tiễn học tập/công tác.',
+        outline: [
+          '<strong>Khái niệm:</strong> Nêu định nghĩa vật chất của V.I. Lênin (thực tại khách quan...) và bản chất của ý thức (hình ảnh chủ quan của thế giới khách quan, phản ánh tích cực, sáng tạo).',
+          '<strong>Vật chất quyết định ý thức:</strong> Quyết định nguồn gốc (bộ óc người + thế giới khách quan), nội dung, bản chất và sự vận động, biến đổi của ý thức.',
+          '<strong>Tính độc lập tương đối &amp; tác động trở lại của ý thức:</strong> Ý thức tác động trở lại vật chất thông qua hoạt động thực tiễn của con người theo 2 chiều (tích cực thúc đẩy nếu phản ánh đúng; tiêu cực kìm hãm nếu sai lệch).',
+          '<strong>Ý nghĩa phương pháp luận:</strong> Tôn trọng tính khách quan kết hợp phát huy tính năng động chủ quan; chống bệnh chủ quan duy ý chí và bệnh thụ động, ỷ lại.',
+          '<strong>Liên hệ thực tiễn:</strong> Đánh giá đúng năng lực, điều kiện thực tế của bản thân khi đặt mục tiêu học tập, đồng thời chủ động rèn luyện phương pháp và ý chí vượt khó.'
+        ],
+        rubric: [
+          { id: 'r1', label: 'Trình bày chính xác định nghĩa vật chất (Lênin) và bản chất ý thức', pts: 2.0 },
+          { id: 'r2', label: 'Phân tích đủ 4 khía cạnh vật chất quyết định ý thức', pts: 2.5 },
+          { id: 'r3', label: 'Phân tích sự tác động trở lại của ý thức thông qua hoạt động thực tiễn (2 chiều)', pts: 2.0 },
+          { id: 'r4', label: 'Rút ra ý nghĩa phương pháp luận (tôn trọng khách quan + phát huy năng động chủ quan)', pts: 2.0 },
+          { id: 'r5', label: 'Liên hệ thực tiễn học tập/công tác cụ thể, logic, rõ ràng', pts: 1.5 }
+        ]
+      },
+      {
+        id: 'essay_2',
+        title: '2. Quy luật Lượng – Chất và vận dụng thực tiễn',
+        prompt: 'Phân tích nội dung quy luật chuyển hóa từ những thay đổi về lượng dẫn đến những thay đổi về chất và ngược lại. Vận dụng chống bệnh chủ quan nóng vội và bảo thủ trì trệ.',
+        outline: [
+          '<strong>Vị trí quy luật:</strong> Là 1 trong 3 quy luật cơ bản của phép biện chứng duy vật, chỉ ra <em>cách thức chung nhất</em> của sự vận động và phát triển.',
+          '<strong>Các khái niệm cơ bản:</strong> Chất (tính quy định khách quan, tương đối ổn định), Lượng (quy mô, trình độ, tốc độ, dễ biến đổi), Độ (giới hạn chưa đổi chất), Điểm nút (giới hạn chuyển hóa), Bước nhảy (giai đoạn chuyển hóa về chất).',
+          '<strong>Nội dung quy luật:</strong> Mọi sự vật bắt đầu từ tích lũy dần về lượng trong giới hạn Độ → đạt Điểm nút → thực hiện Bước nhảy làm thay đổi về Chất → Chất mới ra đời tác động trở lại làm thay đổi quy mô, nhịp điệu của Lượng mới.',
+          '<strong>Ý nghĩa phương pháp luận:</strong> Tích lũy đủ về lượng mới thực hiện bước nhảy; kiên quyết thực hiện bước nhảy khi đã chín muồi; vận dụng linh hoạt các hình thức bước nhảy.',
+          '<strong>Liên hệ chống hai khuynh hướng sai lầm:</strong> Chống <em>tả khuynh</em> (chủ quan, nóng vội, đốt cháy giai đoạn khi chưa đủ lượng) và chống <em>hữu khuynh</em> (bảo thủ, trì trệ, không dám thực hiện bước nhảy khi đã đạt điểm nút).'
+        ],
+        rubric: [
+          { id: 'r1', label: 'Nêu đúng vị trí quy luật và 5 khái niệm (Chất, Lượng, Độ, Điểm nút, Bước nhảy)', pts: 2.5 },
+          { id: 'r2', label: 'Phân tích chiều chuyển hóa từ thay đổi về lượng dẫn đến thay đổi về chất', pts: 2.5 },
+          { id: 'r3', label: 'Phân tích chiều ngược lại: chất mới tác động trở lại lượng mới', pts: 1.5 },
+          { id: 'r4', label: 'Rút ra ý nghĩa phương pháp luận đầy đủ', pts: 1.5 },
+          { id: 'r5', label: 'Vận dụng phân tích rõ bệnh chủ quan nóng vội và bảo thủ trì trệ kèm ví dụ', pts: 2.0 }
+        ]
+      },
+      {
+        id: 'essay_3',
+        title: '3. Quy luật QHSX phù hợp với trình độ LLSX tại Việt Nam',
+        prompt: 'Phân tích quy luật quan hệ sản xuất phù hợp với trình độ phát triển của lực lượng sản xuất và sự vận dụng trong xây dựng nền kinh tế thị trường định hướng XHCN ở Việt Nam.',
+        outline: [
+          '<strong>Khái niệm:</strong> Lực lượng sản xuất (người lao động + tư liệu sản xuất, trong đó công cụ lao động động nhất, người lao động quyết định) và Quan hệ sản xuất (sở hữu, quản lý, phân phối – sở hữu quyết định).',
+          '<strong>LLSX quyết định QHSX:</strong> LLSX là nội dung, QHSX là hình thức; LLSX phát triển đến trình độ nào thì đòi hỏi QHSX phù hợp ở trình độ đó; khi LLSX đổi mới sẽ tất yếu đòi hỏi cải biến QHSX cũ.',
+          '<strong>QHSX tác động trở lại LLSX:</strong> Nếu phù hợp sẽ thúc đẩy LLSX phát triển; nếu không phù hợp (lạc hậu hơn hoặc "vượt trước" giả tạo) sẽ kìm hãm LLSX.',
+          '<strong>Vận dụng ở Việt Nam:</strong> Trước Đổi mới (1986) từng mắc sai lầm đẩy QHSX vượt trước trình độ LLSX; từ Đổi mới đến nay, Đảng ta phát triển nền kinh tế nhiều thành phần, nhiều hình thức sở hữu, vận hành theo cơ chế thị trường định hướng XHCN, đẩy mạnh CNH-HĐH và chuyển đổi số.'
+        ],
+        rubric: [
+          { id: 'r1', label: 'Trình bày chính xác khái niệm và cấu trúc LLSX, QHSX', pts: 2.0 },
+          { id: 'r2', label: 'Phân tích vai trò quyết định của LLSX đối với QHSX', pts: 2.5 },
+          { id: 'r3', label: 'Phân tích sự tác động trở lại của QHSX (cả 2 trường hợp phù hợp & không phù hợp)', pts: 2.0 },
+          { id: 'r4', label: 'Liên hệ bài học Đổi mới 1986 và phát triển kinh tế thị trường định hướng XHCN', pts: 2.5 },
+          { id: 'r5', label: 'Lập luận mạch lạc, dẫn chứng thực tiễn kinh tế Việt Nam hiện nay', pts: 1.0 }
+        ]
+      },
+      {
+        id: 'essay_4',
+        title: '4. Cơ sở hạ tầng – Kiến trúc thượng tầng & Nhà nước pháp quyền XHCN',
+        prompt: 'Phân tích mối quan hệ biện chứng giữa cơ sở hạ tầng và kiến trúc thượng tầng, liên hệ vai trò của Nhà nước pháp quyền XHCN Việt Nam hiện nay.',
+        outline: [
+          '<strong>Khái niệm:</strong> Cơ sở hạ tầng (toàn bộ QHSX hợp thành cơ cấu kinh tế: thống trị, tàn dư, mầm mống) và Kiến trúc thượng tầng (quan điểm tư tưởng + thiết chế tương ứng, trong đó Nhà nước mạnh nhất).',
+          '<strong>CSHT quyết định KTTT:</strong> Quyết định nguồn gốc, cơ cấu, tính chất và sự vận động, biến đổi của KTTT; giai cấp thống trị kinh tế sẽ thống trị về chính trị, tư tưởng.',
+          '<strong>KTTT tác động trở lại CSHT:</strong> Bảo vệ, duy trì, củng cố CSHT sinh ra nó; tác động cùng chiều với quy luật kinh tế sẽ thúc đẩy kinh tế, ngược chiều sẽ kìm hãm.',
+          '<strong>Liên hệ Nhà nước pháp quyền XHCN Việt Nam:</strong> Bản chất của nhân dân, do nhân dân, vì nhân dân dưới sự lãnh đạo của Đảng; giữ vai trò kiến tạo phát triển, hoàn thiện thể chế kinh tế thị trường, cải cách hành chính, phòng chống tham nhũng để thúc đẩy CSHT phát triển bền vững.'
+        ],
+        rubric: [
+          { id: 'r1', label: 'Nêu đúng khái niệm và cấu trúc của CSHT và KTTT', pts: 2.0 },
+          { id: 'r2', label: 'Phân tích vai trò quyết định của CSHT đối với KTTT', pts: 2.5 },
+          { id: 'r3', label: 'Phân tích sự tác động trở lại của KTTT (đặc biệt vai trò của Nhà nước)', pts: 2.0 },
+          { id: 'r4', label: 'Nêu đúng bản chất Nhà nước pháp quyền XHCN Việt Nam', pts: 1.5 },
+          { id: 'r5', label: 'Liên hệ vai trò quản lý, hoàn thiện thể chế thúc đẩy kinh tế hiện nay', pts: 2.0 }
+        ]
+      }
+    ];
+
+    // Parse all 250 questions verbatim
+    function parseQuestionBank() {
+      const raw = document.getElementById('raw-question-bank').textContent.trim();
+      const lines = raw.split('\n').map(l => l.trim()).filter(Boolean);
+      return lines.map(line => {
+        const parts = line.split(' | ');
+        return {
+          id: parseInt(parts[0], 10),
+          topic: parts[1],
+          q: parts[2],
+          opts: [parts[3], parts[4], parts[5], parts[6]],
+          ans: parseInt(parts[7], 10),
+          rat: parts[8]
+        };
+      });
+    }
+
+    const QUESTIONS = parseQuestionBank();
+    const Q_MAP = new Map(QUESTIONS.map(q => [q.id, q]));
+
+    // =========================================================================
+    // 2. PERSISTENT STATE MANAGEMENT
+    // =========================================================================
+    const DEFAULT_STATE = {
+      mastered: [],
+      missed: [],
+      bookmarks: [],
+      totalAnswered: 0,
+      totalCorrect: 0,
+      practicePrefs: { topic: 'ALL', queue: 'ALL', shuffleQ: false, shuffleOpt: false },
+      examHistory: [],
+      essays: {},
+      theme: null
+    };
+
+    function loadState() {
+      try {
+        const saved = JSON.parse(localStorage.getItem(STORAGE_KEY) || '{}');
+        return {
+          ...DEFAULT_STATE,
+          ...saved,
+          practicePrefs: { ...DEFAULT_STATE.practicePrefs, ...(saved.practicePrefs || {}) },
+          essays: saved.essays || {}
+        };
+      } catch (e) {
+        return { ...DEFAULT_STATE };
+      }
+    }
+
+    let state = loadState();
+
+    function saveState() {
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+      } catch (e) {
+        console.warn('Could not persist state to localStorage', e);
+      }
+    }
+
+    // Theme Initialization
+    function applyTheme() {
+      const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
+      const isDark = state.theme ? state.theme === 'dark' : prefersDark;
+      document.documentElement.classList.toggle('dark', isDark);
+    }
+
+    function toggleTheme() {
+      const isDark = document.documentElement.classList.contains('dark');
+      state.theme = isDark ? 'light' : 'dark';
+      applyTheme();
+      saveState();
+    }
+
+    applyTheme();
+
+    // =========================================================================
+    // 3. UI UTILITIES (MODAL, TOAST, ESCAPE, SHUFFLE)
+    // =========================================================================
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;');
+    }
+
+    function shuffleArray(arr) {
+      const a = [...arr];
+      for (let i = a.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [a[i], a[j]] = [a[j], a[i]];
+      }
+      return a;
+    }
+
+    function showToast(msg, type = 'info') {
+      const container = document.getElementById('toast-container');
+      const el = document.createElement('div');
+      const colors = {
+        info: 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900',
+        success: 'bg-emerald-600 text-white',
+        warn: 'bg-amber-600 text-white'
+      };
+      el.className = `pointer-events-auto px-4 py-2.5 rounded-xl text-sm font-medium shadow-lg transition-all duration-300 ${colors[type] || colors.info}`;
+      el.textContent = msg;
+      container.appendChild(el);
+      setTimeout(() => {
+        el.classList.add('opacity-0', 'translate-y-2');
+        setTimeout(() => el.remove(), 300);
+      }, 2400);
+    }
+
+    function openModal(title, bodyHtml, actionsHtml) {
+      const modal = document.getElementById('app-modal');
+      document.getElementById('modal-title').textContent = title;
+      document.getElementById('modal-body').innerHTML = bodyHtml;
+      document.getElementById('modal-actions').innerHTML = actionsHtml;
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('app-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function openShortcutsModal() {
+      const body = `
+        <div class="space-y-2.5 text-sm">
+          <div class="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-800">
+            <span>Chọn đáp án (Luyện tập / Thi thử)</span>
+            <span class="flex gap-1"><kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">A–D</kbd> hoặc <kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">1–4</kbd></span>
+          </div>
+          <div class="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-800">
+            <span>Chuyển câu trước / sau</span>
+            <span class="flex gap-1"><kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">←</kbd> <kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">→</kbd></span>
+          </div>
+          <div class="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-800">
+            <span>Lật thẻ Flashcard 3D</span>
+            <kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">Space</kbd>
+          </div>
+          <div class="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-800">
+            <span>Đánh dấu câu hỏi (Bookmark)</span>
+            <kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">B</kbd>
+          </div>
+          <div class="flex justify-between items-center py-1 border-b border-slate-100 dark:border-slate-800">
+            <span>Mở nhanh ô tìm kiếm</span>
+            <kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">/</kbd>
+          </div>
+          <div class="flex justify-between items-center py-1">
+            <span>Đóng hộp thoại / bỏ chọn ô nhập</span>
+            <kbd class="px-2 py-0.5 bg-slate-100 dark:bg-slate-800 rounded font-mono text-xs">Esc</kbd>
+          </div>
+        </div>
+      `;
+      openModal('Phím tắt bàn phím', body, `<button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-medium">Đã hiểu</button>`);
+    }
+
+    // =========================================================================
+    // 4. NAVIGATION CONTROLLER
+    // =========================================================================
+    let activeTab = 'dashboard';
+
+    function switchTab(tab) {
+      activeTab = tab;
+      document.querySelectorAll('.tab-view').forEach(el => el.classList.add('hidden'));
+      document.getElementById(`view-${tab}`).classList.remove('hidden');
+
+      document.querySelectorAll('.nav-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tab;
+        btn.className = `nav-btn px-3.5 py-1.5 rounded-lg text-sm font-medium transition-all ${
+          isActive
+            ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-sm'
+            : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-white'
+        }`;
+      });
+
+      document.querySelectorAll('.mob-nav-btn').forEach(btn => {
+        const isActive = btn.dataset.tab === tab;
+        btn.className = `mob-nav-btn flex flex-col items-center justify-center py-1 rounded-xl text-[11px] font-medium transition-colors ${
+          isActive
+            ? 'text-indigo-600 dark:text-indigo-400 bg-indigo-50 dark:bg-indigo-950/60'
+            : 'text-slate-500 dark:text-slate-400'
+        }`;
+      });
+
+      if (tab === 'dashboard') renderDashboard();
+      if (tab === 'practice') renderPractice();
+      if (tab === 'exam') renderExam();
+      if (tab === 'browser') renderBrowser();
+      if (tab === 'essay') renderEssay();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    }
+
+    function focusQuickSearch() {
+      if (activeTab !== 'browser') switchTab('browser');
+      setTimeout(() => {
+        const input = document.getElementById('browser-search-input');
+        if (input) { input.focus(); input.select(); }
+      }, 60);
+    }
+
+    // =========================================================================
+    // 5. VIEW 1: DASHBOARD (TỔNG QUAN)
+    // =========================================================================
+    function renderDashboard() {
+      const total = QUESTIONS.length;
+      const masteredCount = state.mastered.length;
+      const missedCount = state.missed.length;
+      const bookmarkCount = state.bookmarks.length;
+      const pct = Math.round((masteredCount / total) * 100);
+      const acc = state.totalAnswered > 0 ? Math.round((state.totalCorrect / state.totalAnswered) * 100) : 0;
+
+      // SVG ring math
+      const r = 46;
+      const circ = 2 * Math.PI * r;
+      const offset = circ - (pct / 100) * circ;
+
+      const topicCards = Object.values(TOPICS).map(t => {
+        const tQs = QUESTIONS.filter(q => q.topic === t.code);
+        const tMastered = tQs.filter(q => state.mastered.includes(q.id)).length;
+        const tPct = Math.round((tMastered / tQs.length) * 100);
+        return `
+          <div class="p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200/80 dark:border-slate-700/60 flex flex-col justify-between gap-3">
+            <div>
+              <div class="flex items-center justify-between gap-2 mb-1">
+                <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">${t.code}</span>
+                <span class="text-xs font-semibold text-slate-600 dark:text-slate-300">${tMastered}/${tQs.length} câu (${tPct}%)</span>
+              </div>
+              <h4 class="text-sm font-semibold text-slate-900 dark:text-white leading-snug">${t.name}</h4>
+            </div>
+            <div>
+              <div class="w-full h-2 rounded-full bg-slate-200 dark:bg-slate-700 overflow-hidden mb-3">
+                <div class="h-full rounded-full bg-indigo-600 dark:bg-indigo-500 transition-all duration-500" style="width:${tPct}%"></div>
+              </div>
+              <button onclick="startTopicPractice('${t.code}')" class="w-full py-1.5 px-3 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 hover:border-indigo-500 dark:hover:border-indigo-400 text-xs font-semibold text-indigo-600 dark:text-indigo-400 transition-colors">
+                Luyện ngay →
+              </button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const historyHtml = state.examHistory.length === 0
+        ? `<div class="text-sm text-slate-500 dark:text-slate-400 py-6 text-center">Chưa có lịch sử thi thử. Hãy thử sức ở tab <strong>Thi thử</strong>!</div>`
+        : `<div class="divide-y divide-slate-100 dark:divide-slate-800">
+            ${state.examHistory.slice(0, 6).map(h => `
+              <div class="py-3 flex items-center justify-between gap-3 text-sm">
+                <div>
+                  <div class="font-semibold text-slate-900 dark:text-white">${h.correct}/${h.total} câu đúng <span class="text-indigo-600 dark:text-indigo-400">(${h.scale10} điểm)</span></div>
+                  <div class="text-xs text-slate-500 dark:text-slate-400">${h.date} • Thời gian: ${h.timeSpent}</div>
+                </div>
+                <span class="px-2.5 py-1 rounded-lg text-xs font-bold ${h.pct >= 80 ? 'bg-emerald-100 text-emerald-700 dark:bg-emerald-900/40 dark:text-emerald-300' : h.pct >= 50 ? 'bg-amber-100 text-amber-700 dark:bg-amber-900/40 dark:text-amber-300' : 'bg-rose-100 text-rose-700 dark:bg-rose-900/40 dark:text-rose-300'}">${h.pct}%</span>
+              </div>
+            `).join('')}
+          </div>`;
+
+      const pairsHtml = CONFUSING_PAIRS.map(p => `
+        <div class="p-3 rounded-xl bg-amber-50/70 dark:bg-amber-950/30 border border-amber-200/70 dark:border-amber-800/50">
+          <div class="text-xs font-bold text-amber-800 dark:text-amber-300 mb-0.5">${p.pair}</div>
+          <div class="text-xs text-slate-700 dark:text-slate-300 mb-1">${p.diff}</div>
+          <div class="text-xs font-semibold text-indigo-700 dark:text-indigo-300">${p.ans}</div>
+        </div>
+      `).join('');
+
+      document.getElementById('view-dashboard').innerHTML = `
+        <div class="space-y-6">
+          <!-- Hero Card -->
+          <div class="rounded-3xl bg-gradient-to-br from-indigo-600 via-indigo-700 to-violet-700 text-white p-6 sm:p-8 shadow-lg">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6">
+              <div class="space-y-3 text-center md:text-left">
+                <span class="inline-block px-3 py-1 rounded-full bg-white/15 text-xs font-semibold tracking-wide">Ngân hàng chuẩn 250 câu • 5 chuyên đề</span>
+                <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight">Chinh phục môn Triết học Mác – Lênin</h1>
+                <p class="text-indigo-100 text-sm max-w-xl">Luyện tập thích ứng thông minh, mô phỏng đề thi bấm giờ chuẩn đại học, tra cứu tức thì bằng Flashcard 3D và luyện viết tự luận kèm thang điểm.</p>
+                <div class="flex flex-wrap justify-center md:justify-start gap-2.5 pt-2">
+                  <button onclick="switchTab('practice')" class="px-5 py-2.5 rounded-xl bg-white text-indigo-700 font-bold text-sm hover:bg-indigo-50 transition-colors shadow-sm">Bắt đầu Luyện tập</button>
+                  <button onclick="switchTab('exam')" class="px-5 py-2.5 rounded-xl bg-indigo-500/40 hover:bg-indigo-500/60 border border-white/25 text-white font-semibold text-sm transition-colors">Vào Thi thử</button>
+                </div>
+              </div>
+              <!-- Mastery Ring -->
+              <div class="flex-shrink-0 flex flex-col items-center">
+                <div class="relative w-32 h-32">
+                  <svg class="w-32 h-32 -rotate-90" viewBox="0 0 112 112">
+                    <circle cx="56" cy="56" r="${r}" stroke="rgba(255,255,255,0.2)" stroke-width="10" fill="none" />
+                    <circle cx="56" cy="56" r="${r}" stroke="#ffffff" stroke-width="10" stroke-linecap="round" fill="none"
+                      stroke-dasharray="${circ}" stroke-dashoffset="${offset}" class="transition-all duration-700" />
+                  </svg>
+                  <div class="absolute inset-0 flex flex-col items-center justify-center">
+                    <span class="text-2xl font-extrabold">${pct}%</span>
+                    <span class="text-[11px] text-indigo-100">Thành thạo</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- KPI Cards -->
+          <div class="grid grid-cols-2 lg:grid-cols-4 gap-4">
+            <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Đã thành thạo</div>
+              <div class="text-2xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">${masteredCount}<span class="text-sm font-medium text-slate-400">/${total}</span></div>
+            </div>
+            <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Độ chính xác</div>
+              <div class="text-2xl font-extrabold text-indigo-600 dark:text-indigo-400 mt-1">${acc}%</div>
+            </div>
+            <button onclick="startQueuePractice('MISSED')" class="text-left p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-rose-400 shadow-sm transition-colors">
+              <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Câu hay sai (ôn ngay)</div>
+              <div class="text-2xl font-extrabold text-rose-600 dark:text-rose-400 mt-1">${missedCount}</div>
+            </button>
+            <button onclick="startQueuePractice('BOOKMARKED')" class="text-left p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-amber-400 shadow-sm transition-colors">
+              <div class="text-xs font-medium text-slate-500 dark:text-slate-400">Câu đã đánh dấu</div>
+              <div class="text-2xl font-extrabold text-amber-500 mt-1">${bookmarkCount}</div>
+            </button>
+          </div>
+
+          <!-- Topic Breakdown -->
+          <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm">
+            <div class="flex items-center justify-between mb-4">
+              <h2 class="text-lg font-bold text-slate-900 dark:text-white">Tiến độ theo 5 chuyên đề</h2>
+              <button onclick="confirmResetProgress()" class="text-xs font-semibold text-rose-600 dark:text-rose-400 hover:underline">Đặt lại tiến độ</button>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+              ${topicCards}
+            </div>
+          </div>
+
+          <!-- Bottom 2-Col: Confusing Pairs & Exam History -->
+          <div class="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm">
+              <h2 class="text-base font-bold text-slate-900 dark:text-white mb-3 flex items-center gap-2">
+                <span class="w-2 h-2 rounded-full bg-amber-500"></span> 5 Cặp câu kinh điển dễ nhầm lẫn
+              </h2>
+              <div class="space-y-2.5">${pairsHtml}</div>
+            </div>
+
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-6 shadow-sm">
+              <div class="flex items-center justify-between mb-3">
+                <h2 class="text-base font-bold text-slate-900 dark:text-white">Lịch sử thi thử gần đây</h2>
+                <button onclick="switchTab('exam')" class="text-xs font-semibold text-indigo-600 dark:text-indigo-400 hover:underline">Thi mới →</button>
+              </div>
+              ${historyHtml}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function startTopicPractice(topicCode) {
+      state.practicePrefs.topic = topicCode;
+      state.practicePrefs.queue = 'ALL';
+      saveState();
+      buildPracticeDeck();
+      switchTab('practice');
+    }
+
+    function startQueuePractice(queueType) {
+      state.practicePrefs.topic = 'ALL';
+      state.practicePrefs.queue = queueType;
+      saveState();
+      buildPracticeDeck();
+      switchTab('practice');
+    }
+
+    function confirmResetProgress() {
+      openModal(
+        'Đặt lại toàn bộ tiến độ?',
+        'Hành động này sẽ xóa danh sách câu đã thuộc, câu làm sai, đánh dấu và lịch sử thi thử. Bài viết tự luận của bạn vẫn được giữ nguyên.',
+        `
+          <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-slate-700 dark:text-slate-300 text-sm font-medium">Hủy</button>
+          <button onclick="executeResetProgress()" class="px-4 py-2 rounded-xl bg-rose-600 hover:bg-rose-700 text-white text-sm font-semibold">Xác nhận đặt lại</button>
+        `
+      );
+    }
+
+    function executeResetProgress() {
+      state.mastered = [];
+      state.missed = [];
+      state.bookmarks = [];
+      state.totalAnswered = 0;
+      state.totalCorrect = 0;
+      state.examHistory = [];
+      saveState();
+      closeModal();
+      buildPracticeDeck();
+      renderDashboard();
+      showToast('Đã đặt lại tiến độ học tập', 'info');
+    }
+
+    // =========================================================================
+    // 6. VIEW 2: ADAPTIVE PRACTICE MODE (LUYỆN TẬP)
+    // =========================================================================
+    let practiceDeck = [];
+    let practiceIdx = 0;
+    let practiceSelected = null; // displayed index 0..3
+    let practiceOptMap = [0, 1, 2, 3]; // maps displayed pos -> original option index
+
+    function buildPracticeDeck() {
+      const { topic, queue, shuffleQ } = state.practicePrefs;
+      let list = QUESTIONS.filter(q => {
+        if (topic !== 'ALL' && q.topic !== topic) return false;
+        if (queue === 'UNMASTERED' && state.mastered.includes(q.id)) return false;
+        if (queue === 'MISSED' && !state.missed.includes(q.id)) return false;
+        if (queue === 'BOOKMARKED' && !state.bookmarks.includes(q.id)) return false;
+        return true;
+      });
+      if (shuffleQ) list = shuffleArray(list);
+      practiceDeck = list;
+      practiceIdx = 0;
+      preparePracticeQuestion();
+    }
+
+    function preparePracticeQuestion() {
+      practiceSelected = null;
+      practiceOptMap = state.practicePrefs.shuffleOpt ? shuffleArray([0, 1, 2, 3]) : [0, 1, 2, 3];
+    }
+
+    function updatePracticePref(key, val) {
+      state.practicePrefs[key] = val;
+      saveState();
+      buildPracticeDeck();
+      renderPractice();
+    }
+
+    function selectPracticeOption(dispIdx) {
+      if (practiceSelected !== null || practiceDeck.length === 0) return;
+      practiceSelected = dispIdx;
+      const q = practiceDeck[practiceIdx];
+      const origIdx = practiceOptMap[dispIdx];
+      const isCorrect = origIdx === q.ans;
+
+      state.totalAnswered++;
+      if (isCorrect) {
+        state.totalCorrect++;
+        if (!state.mastered.includes(q.id)) state.mastered.push(q.id);
+        state.missed = state.missed.filter(id => id !== q.id);
+      } else {
+        if (!state.missed.includes(q.id)) state.missed.push(q.id);
+        state.mastered = state.mastered.filter(id => id !== q.id);
+      }
+      saveState();
+      renderPractice();
+    }
+
+    function navPractice(delta) {
+      if (practiceDeck.length === 0) return;
+      const next = practiceIdx + delta;
+      if (next >= 0 && next < practiceDeck.length) {
+        practiceIdx = next;
+        preparePracticeQuestion();
+        renderPractice();
+      }
+    }
+
+    function jumpPracticeById() {
+      const inp = document.getElementById('practice-jump-id');
+      if (!inp) return;
+      const id = parseInt(inp.value, 10);
+      const found = practiceDeck.findIndex(q => q.id === id);
+      if (found !== -1) {
+        practiceIdx = found;
+        preparePracticeQuestion();
+        renderPractice();
+      } else {
+        showToast(`Không tìm thấy Câu #${id} trong bộ lọc hiện tại`, 'warn');
+      }
+    }
+
+    function toggleBookmark(qId) {
+      if (state.bookmarks.includes(qId)) {
+        state.bookmarks = state.bookmarks.filter(id => id !== qId);
+        showToast(`Đã bỏ đánh dấu Câu #${qId}`);
+      } else {
+        state.bookmarks.push(qId);
+        showToast(`Đã đánh dấu Câu #${qId}`, 'success');
+      }
+      saveState();
+      if (activeTab === 'practice') renderPractice();
+      if (activeTab === 'browser') renderBrowser();
+    }
+
+    function toggleMastered(qId) {
+      if (state.mastered.includes(qId)) {
+        state.mastered = state.mastered.filter(id => id !== qId);
+      } else {
+        state.mastered.push(qId);
+        state.missed = state.missed.filter(id => id !== qId);
+      }
+      saveState();
+      if (activeTab === 'practice') renderPractice();
+      if (activeTab === 'browser') renderBrowser();
+    }
+
+    function renderPractice() {
+      if (practiceDeck.length === 0 && state.practicePrefs.topic === 'ALL' && state.practicePrefs.queue === 'ALL') {
+        buildPracticeDeck();
+      }
+      const p = state.practicePrefs;
+      const q = practiceDeck[practiceIdx];
+
+      const filterBar = `
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-3">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3">
+            <select onchange="updatePracticePref('topic', this.value)" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-medium">
+              <option value="ALL" ${p.topic==='ALL'?'selected':''}>Tất cả 5 chuyên đề (250)</option>
+              ${Object.values(TOPICS).map(t => `<option value="${t.code}" ${p.topic===t.code?'selected':''}>${t.short}</option>`).join('')}
+            </select>
+            <select onchange="updatePracticePref('queue', this.value)" class="px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm font-medium">
+              <option value="ALL" ${p.queue==='ALL'?'selected':''}>Tất cả câu hỏi</option>
+              <option value="UNMASTERED" ${p.queue==='UNMASTERED'?'selected':''}>Chưa thành thạo (${QUESTIONS.length - state.mastered.length})</option>
+              <option value="MISSED" ${p.queue==='MISSED'?'selected':''}>Câu làm sai (${state.missed.length})</option>
+              <option value="BOOKMARKED" ${p.queue==='BOOKMARKED'?'selected':''}>Đã đánh dấu (${state.bookmarks.length})</option>
+            </select>
+            <label class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm cursor-pointer select-none">
+              <input type="checkbox" ${p.shuffleQ?'checked':''} onchange="updatePracticePref('shuffleQ', this.checked)" class="rounded text-indigo-600 focus:ring-indigo-500" />
+              <span>Đảo thứ tự câu hỏi</span>
+            </label>
+            <label class="flex items-center gap-2 px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm cursor-pointer select-none">
+              <input type="checkbox" ${p.shuffleOpt?'checked':''} onchange="updatePracticePref('shuffleOpt', this.checked)" class="rounded text-indigo-600 focus:ring-indigo-500" />
+              <span>Đảo thứ tự đáp án</span>
+            </label>
+          </div>
+        </div>
+      `;
+
+      if (!q) {
+        document.getElementById('view-practice').innerHTML = `
+          <div class="max-w-4xl mx-auto space-y-5">
+            ${filterBar}
+            <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-10 text-center">
+              <div class="text-lg font-bold text-slate-900 dark:text-white mb-2">Không có câu hỏi nào trong bộ lọc này</div>
+              <p class="text-sm text-slate-500 dark:text-slate-400 mb-4">Bạn đã hoàn thành hoặc chưa có câu hỏi thuộc danh sách này.</p>
+              <button onclick="updatePracticePref('queue', 'ALL'); updatePracticePref('topic', 'ALL');" class="px-4 py-2 rounded-xl bg-indigo-600 text-white text-sm font-semibold">Xem tất cả 250 câu</button>
+            </div>
+          </div>
+        `;
+        return;
+      }
+
+      const isBookmarked = state.bookmarks.includes(q.id);
+      const isMastered = state.mastered.includes(q.id);
+
+      const optionsHtml = practiceOptMap.map((origIdx, dispIdx) => {
+        let style = 'bg-slate-50 dark:bg-slate-800/70 border-slate-200 dark:border-slate-700 hover:border-indigo-400 dark:hover:border-indigo-500';
+        let badgeStyle = 'bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-300 border-slate-300 dark:border-slate-600';
+
+        if (practiceSelected !== null) {
+          if (origIdx === q.ans) {
+            style = 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-500 text-emerald-900 dark:text-emerald-100';
+            badgeStyle = 'bg-emerald-600 text-white border-emerald-600';
+          } else if (dispIdx === practiceSelected) {
+            style = 'bg-rose-50 dark:bg-rose-950/50 border-rose-500 text-rose-900 dark:text-rose-100';
+            badgeStyle = 'bg-rose-600 text-white border-rose-600';
+          } else {
+            style = 'bg-slate-50/50 dark:bg-slate-800/30 border-slate-200/60 dark:border-slate-800 opacity-60';
+          }
+        }
+
+        return `
+          <button onclick="selectPracticeOption(${dispIdx})" ${practiceSelected !== null ? 'disabled' : ''} class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-start gap-3.5 ${style}">
+            <span class="flex-shrink-0 w-7 h-7 rounded-lg border flex items-center justify-center text-xs font-bold ${badgeStyle}">${LETTERS[dispIdx]}</span>
+            <span class="text-sm sm:text-base leading-relaxed pt-0.5">${escapeHtml(q.opts[origIdx])}</span>
+          </button>
+        `;
+      }).join('');
+
+      const feedbackHtml = practiceSelected !== null ? `
+        <div class="mt-5 p-4 rounded-2xl ${practiceOptMap[practiceSelected] === q.ans ? 'bg-emerald-50 dark:bg-emerald-950/40 border border-emerald-200 dark:border-emerald-800' : 'bg-rose-50 dark:bg-rose-950/40 border border-rose-200 dark:border-rose-800'}">
+          <div class="font-bold text-sm mb-1 ${practiceOptMap[practiceSelected] === q.ans ? 'text-emerald-700 dark:text-emerald-300' : 'text-rose-700 dark:text-rose-300'}">
+            ${practiceOptMap[practiceSelected] === q.ans ? '✓ Chính xác!' : `✗ Chưa chính xác — Đáp án đúng là ${LETTERS[practiceOptMap.indexOf(q.ans)]}`}
+          </div>
+          <p class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed"><strong>Giải thích:</strong> ${escapeHtml(q.rat)}</p>
+        </div>
+      ` : '';
+
+      document.getElementById('view-practice').innerHTML = `
+        <div class="max-w-4xl mx-auto space-y-5">
+          ${filterBar}
+          <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm">
+            <!-- Card Header -->
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+              <div class="flex items-center gap-2">
+                <span class="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Câu #${q.id}</span>
+                <span class="px-2.5 py-1 rounded-lg bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 text-xs font-medium">${TOPICS[q.topic].short}</span>
+                <span class="text-xs text-slate-400 font-medium">(${practiceIdx + 1} / ${practiceDeck.length})</span>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="toggleMastered(${q.id})" class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${isMastered ? 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-400 text-emerald-700 dark:text-emerald-300' : 'border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white'}">
+                  ${isMastered ? '✓ Đã thuộc' : 'Đánh dấu đã thuộc'}
+                </button>
+                <button onclick="toggleBookmark(${q.id})" title="Đánh dấu (B)" class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${isBookmarked ? 'bg-amber-50 dark:bg-amber-950/50 border-amber-400 text-amber-600 dark:text-amber-300' : 'border-slate-200 dark:border-slate-700 text-slate-500 hover:text-slate-800 dark:hover:text-white'}">
+                  ${isBookmarked ? '★ Đã lưu' : '☆ Lưu'}
+                </button>
+              </div>
+            </div>
+
+            <!-- Question Text -->
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-5">${escapeHtml(q.q)}</h3>
+
+            <!-- Options -->
+            <div class="space-y-3">${optionsHtml}</div>
+            ${feedbackHtml}
+
+            <!-- Footer Navigation -->
+            <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex flex-wrap items-center justify-between gap-3">
+              <div class="flex items-center gap-2">
+                <button onclick="navPractice(-1)" ${practiceIdx === 0 ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 disabled:opacity-40 text-sm font-semibold transition-colors">← Trước</button>
+                <button onclick="navPractice(1)" ${practiceIdx >= practiceDeck.length - 1 ? 'disabled' : ''} class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 disabled:opacity-40 text-white text-sm font-semibold transition-colors">Tiếp →</button>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <input id="practice-jump-id" type="number" min="1" max="250" placeholder="ID câu..." class="w-24 px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs" onkeydown="if(event.key==='Enter') jumpPracticeById()" />
+                <button onclick="jumpPracticeById()" class="px-3 py-1.5 rounded-xl bg-slate-200 dark:bg-slate-700 text-xs font-semibold hover:bg-slate-300 dark:hover:bg-slate-600">Đi tới</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 7. VIEW 3: TIMED MOCK EXAM SIMULATOR (THI THỬ)
+    // =========================================================================
+    let examConfig = { count: 40, minutes: 30, mode: 'PROPORTIONAL', selectedTopics: Object.keys(TOPICS) };
+    let examSession = null; // { questions, answers: {}, flags: Set, currentIdx, startTime, endTime, remainingSec, timerId, submitted, reviewFilter }
+
+    function renderExam() {
+      const container = document.getElementById('view-exam');
+      if (!examSession) {
+        renderExamSetup(container);
+      } else if (!examSession.submitted) {
+        renderExamLive(container);
+      } else {
+        renderExamReport(container);
+      }
+    }
+
+    function renderExamSetup(container) {
+      container.innerHTML = `
+        <div class="max-w-3xl mx-auto rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-6">
+          <div>
+            <span class="px-3 py-1 rounded-full bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Mô phỏng phòng thi chuẩn</span>
+            <h2 class="text-2xl font-extrabold text-slate-900 dark:text-white mt-2">Thiết lập đề thi thử</h2>
+            <p class="text-sm text-slate-500 dark:text-slate-400 mt-1">Tự động đếm ngược, nộp bài khi hết giờ và chấm điểm chi tiết thang 10.</p>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+            <div>
+              <label class="block text-sm font-semibold mb-2">Số lượng câu hỏi (5–250)</label>
+              <div class="flex flex-wrap gap-2 mb-2">
+                ${[20, 40, 50, 60].map(n => `<button onclick="examConfig.count=${n}; renderExam()" class="px-3 py-1.5 rounded-xl text-xs font-bold border ${examConfig.count===n ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700'}">${n} câu</button>`).join('')}
+              </div>
+              <input type="number" min="5" max="250" value="${examConfig.count}" onchange="examConfig.count=Math.max(5,Math.min(250,parseInt(this.value)||40))" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+            </div>
+
+            <div>
+              <label class="block text-sm font-semibold mb-2">Thời gian làm bài (phút)</label>
+              <div class="flex flex-wrap gap-2 mb-2">
+                ${[10, 15, 30, 45, 60].map(m => `<button onclick="examConfig.minutes=${m}; renderExam()" class="px-3 py-1.5 rounded-xl text-xs font-bold border ${examConfig.minutes===m ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700'}">${m} phút</button>`).join('')}
+              </div>
+              <input type="number" min="1" max="180" value="${examConfig.minutes}" onchange="examConfig.minutes=Math.max(1,Math.min(180,parseInt(this.value)||30))" class="w-full px-3 py-2 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-sm font-semibold mb-2">Phân bổ câu hỏi theo chuyên đề</label>
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5 mb-3">
+              ${[
+                ['PROPORTIONAL', 'Tỷ lệ chuẩn ngân hàng'],
+                ['EQUAL', 'Chia đều các chuyên đề'],
+                ['MANUAL', 'Tự chọn chuyên đề']
+              ].map(([val, lbl]) => `
+                <button onclick="examConfig.mode='${val}'; renderExam()" class="p-3 rounded-xl border text-xs font-semibold text-left ${examConfig.mode===val ? 'bg-indigo-50 dark:bg-indigo-950/50 border-indigo-500 text-indigo-700 dark:text-indigo-300' : 'border-slate-200 dark:border-slate-700'}">${lbl}</button>
+              `).join('')}
+            </div>
+
+            ${examConfig.mode === 'MANUAL' ? `
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 p-3.5 rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700">
+                ${Object.values(TOPICS).map(t => `
+                  <label class="flex items-center gap-2 text-xs font-medium cursor-pointer">
+                    <input type="checkbox" ${examConfig.selectedTopics.includes(t.code)?'checked':''} onchange="toggleExamTopic('${t.code}', this.checked)" class="rounded text-indigo-600" />
+                    <span>${t.short}</span>
+                  </label>
+                `).join('')}
+              </div>
+            ` : ''}
+          </div>
+
+          <button onclick="startExam()" class="w-full py-3.5 rounded-2xl bg-indigo-600 hover:bg-indigo-700 text-white font-bold text-base shadow-md transition-colors">
+            Bắt đầu làm bài thi ngay
+          </button>
+        </div>
+      `;
+    }
+
+    function toggleExamTopic(code, checked) {
+      if (checked && !examConfig.selectedTopics.includes(code)) examConfig.selectedTopics.push(code);
+      if (!checked) examConfig.selectedTopics = examConfig.selectedTopics.filter(c => c !== code);
+    }
+
+    function startExam() {
+      let pool = [];
+      const count = examConfig.count;
+
+      if (examConfig.mode === 'PROPORTIONAL') {
+        pool = shuffleArray(QUESTIONS).slice(0, count);
+      } else if (examConfig.mode === 'EQUAL') {
+        const codes = Object.keys(TOPICS);
+        const per = Math.floor(count / codes.length);
+        let picked = [];
+        codes.forEach(c => {
+          picked = picked.concat(shuffleArray(QUESTIONS.filter(q => q.topic === c)).slice(0, per));
+        });
+        const remaining = QUESTIONS.filter(q => !picked.some(p => p.id === q.id));
+        picked = picked.concat(shuffleArray(remaining).slice(0, count - picked.length));
+        pool = shuffleArray(picked);
+      } else {
+        const validTopics = examConfig.selectedTopics.length ? examConfig.selectedTopics : Object.keys(TOPICS);
+        const filtered = QUESTIONS.filter(q => validTopics.includes(q.topic));
+        pool = shuffleArray(filtered).slice(0, Math.min(count, filtered.length));
+      }
+
+      if (pool.length === 0) {
+        showToast('Vui lòng chọn ít nhất 1 chuyên đề!', 'warn');
+        return;
+      }
+
+      examSession = {
+        questions: pool,
+        answers: {},
+        flags: new Set(),
+        currentIdx: 0,
+        startTime: Date.now(),
+        totalSec: examConfig.minutes * 60,
+        remainingSec: examConfig.minutes * 60,
+        timerId: null,
+        submitted: false,
+        reviewFilter: 'ALL'
+      };
+
+      examSession.timerId = setInterval(() => {
+        if (!examSession || examSession.submitted) return;
+        examSession.remainingSec--;
+        updateExamTimerDom();
+        if (examSession.remainingSec <= 0) {
+          submitExam(true);
+        }
+      }, 1000);
+
+      renderExam();
+    }
+
+    function formatTime(sec) {
+      const s = Math.max(0, sec);
+      const m = Math.floor(s / 60);
+      const r = s % 60;
+      return `${String(m).padStart(2, '0')}:${String(r).padStart(2, '0')}`;
+    }
+
+    function updateExamTimerDom() {
+      const el = document.getElementById('exam-timer-badge');
+      if (!el || !examSession) return;
+      el.textContent = formatTime(examSession.remainingSec);
+      el.className = `px-3 py-1.5 rounded-xl font-mono font-bold text-sm ${
+        examSession.remainingSec < 60
+          ? 'bg-rose-600 text-white animate-pulse'
+          : examSession.remainingSec < 300
+          ? 'bg-amber-500 text-white'
+          : 'bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900'
+      }`;
+    }
+
+    function selectExamOption(optIdx) {
+      if (!examSession || examSession.submitted) return;
+      const q = examSession.questions[examSession.currentIdx];
+      examSession.answers[q.id] = optIdx;
+      renderExam();
+    }
+
+    function toggleExamFlag() {
+      const q = examSession.questions[examSession.currentIdx];
+      if (examSession.flags.has(q.id)) examSession.flags.delete(q.id);
+      else examSession.flags.add(q.id);
+      renderExam();
+    }
+
+    function confirmSubmitExam() {
+      const answered = Object.keys(examSession.answers).length;
+      const total = examSession.questions.length;
+      const unanswered = total - answered;
+      const msg = unanswered > 0
+        ? `Bạn mới trả lời <strong>${answered}/${total}</strong> câu (còn <strong>${unanswered}</strong> câu chưa chọn). Bạn có chắc chắn muốn nộp bài?`
+        : `Bạn đã hoàn thành tất cả <strong>${total}/${total}</strong> câu. Xác nhận nộp bài ngay?`;
+      openModal(
+        'Xác nhận nộp bài thi',
+        msg,
+        `
+          <button onclick="closeModal()" class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 text-sm font-medium">Làm tiếp</button>
+          <button onclick="closeModal(); submitExam(false);" class="px-4 py-2 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-semibold">Nộp bài</button>
+        `
+      );
+    }
+
+    function submitExam(auto = false) {
+      if (!examSession || examSession.submitted) return;
+      clearInterval(examSession.timerId);
+      examSession.submitted = true;
+      const spentSec = examSession.totalSec - examSession.remainingSec;
+
+      let correct = 0;
+      examSession.questions.forEach(q => {
+        const chosen = examSession.answers[q.id];
+        if (chosen === q.ans) {
+          correct++;
+          if (!state.mastered.includes(q.id)) state.mastered.push(q.id);
+          state.missed = state.missed.filter(id => id !== q.id);
+        } else {
+          if (!state.missed.includes(q.id)) state.missed.push(q.id);
+        }
+      });
+
+      const total = examSession.questions.length;
+      const pct = Math.round((correct / total) * 100);
+      const scale10 = ((correct / total) * 10).toFixed(2);
+      examSession.result = { correct, total, pct, scale10, timeSpent: formatTime(spentSec) };
+
+      state.examHistory.unshift({
+        correct, total, pct, scale10,
+        timeSpent: formatTime(spentSec),
+        date: new Date().toLocaleString('vi-VN')
+      });
+      state.examHistory = state.examHistory.slice(0, 20);
+      saveState();
+
+      if (auto) showToast('Hết giờ! Hệ thống đã tự động nộp bài.', 'warn');
+      renderExam();
+    }
+
+    function renderExamLive(container) {
+      const q = examSession.questions[examSession.currentIdx];
+      const chosen = examSession.answers[q.id];
+      const isFlagged = examSession.flags.has(q.id);
+      const answeredCount = Object.keys(examSession.answers).length;
+
+      const navGrid = examSession.questions.map((item, idx) => {
+        const isCurr = idx === examSession.currentIdx;
+        const isAns = examSession.answers[item.id] !== undefined;
+        const isFlg = examSession.flags.has(item.id);
+        let cls = 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300 border-transparent';
+        if (isAns) cls = 'bg-indigo-100 dark:bg-indigo-900/60 text-indigo-700 dark:text-indigo-200 border-indigo-300 dark:border-indigo-700';
+        if (isFlg) cls = 'bg-amber-100 dark:bg-amber-900/60 text-amber-800 dark:text-amber-200 border-amber-400';
+        if (isCurr) cls += ' ring-2 ring-indigo-600 dark:ring-indigo-400 font-extrabold';
+        return `<button onclick="examSession.currentIdx=${idx}; renderExam()" class="h-9 rounded-lg border text-xs font-semibold transition-all ${cls}">${idx + 1}</button>`;
+      }).join('');
+
+      container.innerHTML = `
+        <div class="space-y-5">
+          <!-- Exam Sticky Header -->
+          <div class="sticky top-16 z-30 rounded-2xl bg-white/95 dark:bg-slate-900/95 backdrop-blur border border-slate-200 dark:border-slate-800 p-3.5 flex flex-wrap items-center justify-between gap-3 shadow-sm">
+            <div class="flex items-center gap-3">
+              <span id="exam-timer-badge" class="px-3 py-1.5 rounded-xl font-mono font-bold text-sm bg-slate-900 dark:bg-slate-100 text-white dark:text-slate-900">${formatTime(examSession.remainingSec)}</span>
+              <span class="text-sm font-semibold text-slate-700 dark:text-slate-300">Đã làm: <strong class="text-indigo-600 dark:text-indigo-400">${answeredCount}/${examSession.questions.length}</strong></span>
+            </div>
+            <button onclick="confirmSubmitExam()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-700 text-white text-sm font-bold shadow-sm transition-colors">Nộp bài</button>
+          </div>
+
+          <div class="grid grid-cols-1 lg:grid-cols-3 gap-6">
+            <!-- Question Area -->
+            <div class="lg:col-span-2 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm">
+              <div class="flex items-center justify-between gap-2 mb-4 pb-3 border-b border-slate-100 dark:border-slate-800">
+                <div class="flex items-center gap-2">
+                  <span class="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Câu ${examSession.currentIdx + 1} / ${examSession.questions.length}</span>
+                  <span class="text-xs text-slate-400">(Mã #${q.id} • ${q.topic})</span>
+                </div>
+                <button onclick="toggleExamFlag()" class="px-3 py-1.5 rounded-xl text-xs font-semibold border transition-colors ${isFlagged ? 'bg-amber-100 dark:bg-amber-950 border-amber-400 text-amber-700 dark:text-amber-300' : 'border-slate-200 dark:border-slate-700 text-slate-500'}">
+                  ${isFlagged ? '⚑ Đã gắn cờ' : '⚐ Xem lại sau'}
+                </button>
+              </div>
+
+              <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-5">${escapeHtml(q.q)}</h3>
+
+              <div class="space-y-3">
+                ${q.opts.map((opt, idx) => `
+                  <button onclick="selectExamOption(${idx})" class="w-full text-left p-4 rounded-2xl border-2 transition-all flex items-start gap-3.5 ${
+                    chosen === idx
+                      ? 'bg-indigo-50 dark:bg-indigo-950/60 border-indigo-600 text-indigo-950 dark:text-indigo-100'
+                      : 'bg-slate-50 dark:bg-slate-800/70 border-slate-200 dark:border-slate-700 hover:border-indigo-400'
+                  }">
+                    <span class="flex-shrink-0 w-7 h-7 rounded-lg border flex items-center justify-center text-xs font-bold ${
+                      chosen === idx ? 'bg-indigo-600 text-white border-indigo-600' : 'bg-white dark:bg-slate-900 border-slate-300 dark:border-slate-600'
+                    }">${LETTERS[idx]}</span>
+                    <span class="text-sm sm:text-base leading-relaxed pt-0.5">${escapeHtml(opt)}</span>
+                  </button>
+                `).join('')}
+              </div>
+
+              <div class="mt-6 pt-4 border-t border-slate-100 dark:border-slate-800 flex justify-between">
+                <button onclick="if(examSession.currentIdx>0){examSession.currentIdx--; renderExam()}" ${examSession.currentIdx===0?'disabled':''} class="px-4 py-2 rounded-xl bg-slate-100 dark:bg-slate-800 disabled:opacity-40 text-sm font-semibold">← Câu trước</button>
+                <button onclick="if(examSession.currentIdx<examSession.questions.length-1){examSession.currentIdx++; renderExam()}" ${examSession.currentIdx>=examSession.questions.length-1?'disabled':''} class="px-4 py-2 rounded-xl bg-indigo-600 text-white disabled:opacity-40 text-sm font-semibold">Câu tiếp →</button>
+              </div>
+            </div>
+
+            <!-- Navigator Grid -->
+            <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 shadow-sm h-fit">
+              <h4 class="text-sm font-bold mb-3">Danh sách câu hỏi</h4>
+              <div class="grid grid-cols-5 sm:grid-cols-8 lg:grid-cols-5 gap-2">${navGrid}</div>
+              <div class="mt-4 pt-3 border-t border-slate-100 dark:border-slate-800 flex flex-wrap gap-3 text-[11px] text-slate-500">
+                <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-indigo-200 dark:bg-indigo-900 inline-block"></span> Đã làm</span>
+                <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-amber-200 dark:bg-amber-900 inline-block"></span> Gắn cờ</span>
+                <span class="flex items-center gap-1"><span class="w-3 h-3 rounded bg-slate-200 dark:bg-slate-700 inline-block"></span> Chưa làm</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+      updateExamTimerDom();
+    }
+
+    function renderExamReport(container) {
+      const r = examSession.result;
+      const filter = examSession.reviewFilter;
+
+      // Per-topic breakdown
+      const topicBars = Object.values(TOPICS).map(t => {
+        const items = examSession.questions.filter(q => q.topic === t.code);
+        if (items.length === 0) return '';
+        const ok = items.filter(q => examSession.answers[q.id] === q.ans).length;
+        const p = Math.round((ok / items.length) * 100);
+        return `
+          <div class="space-y-1">
+            <div class="flex justify-between text-xs font-medium">
+              <span>${t.short}</span>
+              <span>${ok}/${items.length} (${p}%)</span>
+            </div>
+            <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
+              <div class="h-full rounded-full ${p>=70?'bg-emerald-500':p>=50?'bg-amber-500':'bg-rose-500'}" style="width:${p}%"></div>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const reviewItems = examSession.questions.filter(q => {
+        const isOk = examSession.answers[q.id] === q.ans;
+        if (filter === 'WRONG') return !isOk;
+        if (filter === 'RIGHT') return isOk;
+        return true;
+      });
+
+      container.innerHTML = `
+        <div class="max-w-4xl mx-auto space-y-6">
+          <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm">
+            <div class="flex flex-col sm:flex-row items-center justify-between gap-4 pb-6 border-b border-slate-100 dark:border-slate-800">
+              <div>
+                <h2 class="text-2xl font-extrabold text-slate-900 dark:text-white">Kết quả bài thi thử</h2>
+                <p class="text-sm text-slate-500 mt-1">Thời gian hoàn thành: <strong>${r.timeSpent}</strong></p>
+              </div>
+              <button onclick="examSession=null; renderExam()" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-700 text-white text-sm font-bold">Tạo đề thi mới</button>
+            </div>
+
+            <div class="grid grid-cols-3 gap-4 my-6 text-center">
+              <div class="p-4 rounded-2xl bg-indigo-50 dark:bg-indigo-950/50">
+                <div class="text-xs text-slate-500 dark:text-slate-400">Điểm thang 10</div>
+                <div class="text-3xl font-extrabold text-indigo-600 dark:text-indigo-400 mt-1">${r.scale10}</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50">
+                <div class="text-xs text-slate-500 dark:text-slate-400">Số câu đúng</div>
+                <div class="text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 mt-1">${r.correct}/${r.total}</div>
+              </div>
+              <div class="p-4 rounded-2xl bg-slate-100 dark:bg-slate-800">
+                <div class="text-xs text-slate-500 dark:text-slate-400">Độ chính xác</div>
+                <div class="text-3xl font-extrabold text-slate-900 dark:text-white mt-1">${r.pct}%</div>
+              </div>
+            </div>
+
+            <div class="space-y-3">
+              <h3 class="text-sm font-bold">Phân tích theo chuyên đề</h3>
+              ${topicBars}
+            </div>
+          </div>
+
+          <!-- Item-by-item Review -->
+          <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-6 shadow-sm space-y-4">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <h3 class="text-lg font-bold">Xem lại chi tiết từng câu</h3>
+              <div class="flex gap-1.5">
+                ${[['ALL','Tất cả'], ['WRONG','Câu sai'], ['RIGHT','Câu đúng']].map(([k, l]) => `
+                  <button onclick="examSession.reviewFilter='${k}'; renderExam()" class="px-3 py-1.5 rounded-xl text-xs font-semibold ${filter===k ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800 text-slate-600 dark:text-slate-300'}">${l}</button>
+                `).join('')}
+              </div>
+            </div>
+
+            <div class="space-y-4">
+              ${reviewItems.map(q => {
+                const chosen = examSession.answers[q.id];
+                const isOk = chosen === q.ans;
+                return `
+                  <div class="p-4 rounded-2xl border ${isOk ? 'border-emerald-200 dark:border-emerald-900 bg-emerald-50/30 dark:bg-emerald-950/20' : 'border-rose-200 dark:border-rose-900 bg-rose-50/30 dark:bg-rose-950/20'}">
+                    <div class="flex items-center justify-between gap-2 mb-1.5">
+                      <span class="text-xs font-bold text-indigo-600 dark:text-indigo-400">Câu #${q.id} • ${q.topic}</span>
+                      <span class="text-xs font-bold ${isOk ? 'text-emerald-600' : 'text-rose-600'}">${isOk ? '✓ Đúng' : chosen === undefined ? '✗ Bỏ trống' : '✗ Sai'}</span>
+                    </div>
+                    <div class="text-sm font-semibold mb-2">${escapeHtml(q.q)}</div>
+                    <div class="text-xs space-y-1 mb-2">
+                      ${chosen !== undefined && !isOk ? `<div class="text-rose-600 dark:text-rose-400">Bạn chọn: <strong>${LETTERS[chosen]}.</strong> ${escapeHtml(q.opts[chosen])}</div>` : ''}
+                      <div class="text-emerald-700 dark:text-emerald-400">Đáp án đúng: <strong>${LETTERS[q.ans]}.</strong> ${escapeHtml(q.opts[q.ans])}</div>
+                    </div>
+                    <div class="text-xs text-slate-600 dark:text-slate-300 bg-white/70 dark:bg-slate-900/70 p-2.5 rounded-xl"><strong>Giải thích:</strong> ${escapeHtml(q.rat)}</div>
+                  </div>
+                `;
+              }).join('')}
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 8. VIEW 4: ACTIVE RECALL & KNOWLEDGE BROWSER (TRA CỨU & FLASHCARD 3D)
+    // =========================================================================
+    let browserState = {
+      query: '',
+      topic: 'ALL',
+      status: 'ALL',
+      viewMode: 'LIST', // LIST | FLASHCARD
+      showAnswers: true,
+      pageSize: 25,
+      fcIdx: 0,
+      fcFlipped: false,
+      fcShuffled: false,
+      fcOrder: []
+    };
+
+    function getFilteredBrowserQuestions() {
+      const qStr = browserState.query.trim().toLowerCase();
+      const idMatch = qStr.match(/^(?:câu\s*)?#?(\d+)$/i);
+
+      return QUESTIONS.filter(item => {
+        if (browserState.topic !== 'ALL' && item.topic !== browserState.topic) return false;
+        if (browserState.status === 'BOOKMARKED' && !state.bookmarks.includes(item.id)) return false;
+        if (browserState.status === 'MISSED' && !state.missed.includes(item.id)) return false;
+        if (browserState.status === 'MASTERED' && !state.mastered.includes(item.id)) return false;
+        if (!qStr) return true;
+        if (idMatch) return item.id === parseInt(idMatch[1], 10);
+        return (
+          item.q.toLowerCase().includes(qStr) ||
+          item.rat.toLowerCase().includes(qStr) ||
+          item.opts.some(o => o.toLowerCase().includes(qStr)) ||
+          String(item.id) === qStr
+        );
+      });
+    }
+
+    function highlightText(text, query) {
+      const safe = escapeHtml(text);
+      const q = query.trim();
+      if (!q || /^(?:câu\s*)?#?\d+$/i.test(q)) return safe;
+      const escapedQ = q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+      return safe.replace(new RegExp(`(${escapedQ})`, 'gi'), '<mark>$1</mark>');
+    }
+
+    function syncFlashcardOrder(list) {
+      browserState.fcOrder = browserState.fcShuffled ? shuffleArray(list) : [...list];
+      browserState.fcIdx = 0;
+      browserState.fcFlipped = false;
+    }
+
+    function renderBrowser() {
+      const list = getFilteredBrowserQuestions();
+      if (browserState.viewMode === 'FLASHCARD' && (browserState.fcOrder.length !== list.length || browserState.fcIdx >= browserState.fcOrder.length)) {
+        syncFlashcardOrder(list);
+      }
+
+      const controls = `
+        <div class="rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-4 shadow-sm space-y-3">
+          <div class="flex flex-col sm:flex-row gap-3">
+            <div class="relative flex-1">
+              <input id="browser-search-input" type="text" value="${escapeHtml(browserState.query)}" oninput="browserState.query=this.value; browserState.pageSize=25; browserState.fcIdx=0; browserState.fcFlipped=false; renderBrowserResultsOnly()" placeholder="Tìm theo từ khóa, khái niệm hoặc số câu (vd: 25, #178, Lênin)..." class="w-full pl-9 pr-4 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-sm focus:ring-2 focus:ring-indigo-500 focus:outline-none" />
+              <svg class="w-4 h-4 text-slate-400 absolute left-3 top-3" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m1.85-5.15a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
+            </div>
+            <div class="flex rounded-xl bg-slate-100 dark:bg-slate-800 p-1">
+              <button onclick="browserState.viewMode='LIST'; renderBrowser()" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${browserState.viewMode==='LIST' ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-sm' : 'text-slate-600 dark:text-slate-400'}">Danh sách Hỏi–Đáp</button>
+              <button onclick="browserState.viewMode='FLASHCARD'; syncFlashcardOrder(getFilteredBrowserQuestions()); renderBrowser()" class="px-3.5 py-1.5 rounded-lg text-xs font-bold transition-all ${browserState.viewMode==='FLASHCARD' ? 'bg-white dark:bg-slate-900 text-indigo-600 dark:text-indigo-400 shadow-sm' : 'text-slate-600 dark:text-slate-400'}">Thẻ 3D Flashcard</button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div class="flex flex-wrap gap-1.5">
+              <select onchange="browserState.topic=this.value; browserState.pageSize=25; syncFlashcardOrder(getFilteredBrowserQuestions()); renderBrowser()" class="px-2.5 py-1.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 text-xs font-medium">
+                <option value="ALL" ${browserState.topic==='ALL'?'selected':''}>Tất cả chuyên đề</option>
+                ${Object.values(TOPICS).map(t => `<option value="${t.code}" ${browserState.topic===t.code?'selected':''}>${t.short}</option>`).join('')}
+              </select>
+              ${[['ALL','Tất cả'], ['BOOKMARKED','Đã lưu'], ['MISSED','Hay sai'], ['MASTERED','Đã thuộc']].map(([k,l]) => `
+                <button onclick="browserState.status='${k}'; browserState.pageSize=25; syncFlashcardOrder(getFilteredBrowserQuestions()); renderBrowser()" class="px-2.5 py-1.5 rounded-xl text-xs font-semibold border ${browserState.status===k ? 'bg-indigo-600 text-white border-indigo-600' : 'border-slate-200 dark:border-slate-700 text-slate-600 dark:text-slate-300'}">${l}</button>
+              `).join('')}
+            </div>
+            ${browserState.viewMode === 'LIST' ? `
+              <button onclick="browserState.showAnswers=!browserState.showAnswers; renderBrowserResultsOnly()" class="px-3 py-1.5 rounded-xl text-xs font-semibold bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700">
+                ${browserState.showAnswers ? '👁 Ẩn đáp án (Tự nhẩm)' : '👁 Hiện đáp án'}
+              </button>
+            ` : `
+              <button onclick="browserState.fcShuffled=!browserState.fcShuffled; syncFlashcardOrder(getFilteredBrowserQuestions()); renderBrowserResultsOnly()" class="px-3 py-1.5 rounded-xl text-xs font-semibold ${browserState.fcShuffled ? 'bg-indigo-600 text-white' : 'bg-slate-100 dark:bg-slate-800'}">
+                🔀 ${browserState.fcShuffled ? 'Đang đảo thẻ' : 'Đảo thứ tự thẻ'}
+              </button>
+            `}
+          </div>
+        </div>
+      `;
+
+      document.getElementById('view-browser').innerHTML = `
+        <div class="max-w-5xl mx-auto space-y-5">
+          ${controls}
+          <div id="browser-results-area"></div>
+        </div>
+      `;
+      renderBrowserResultsOnly();
+    }
+
+    function renderBrowserResultsOnly() {
+      const area = document.getElementById('browser-results-area');
+      if (!area) return;
+      const list = getFilteredBrowserQuestions();
+
+      if (list.length === 0) {
+        area.innerHTML = `<div class="p-10 text-center rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-sm text-slate-500">Không tìm thấy câu hỏi nào khớp với điều kiện tìm kiếm.</div>`;
+        return;
+      }
+
+      if (browserState.viewMode === 'LIST') {
+        const visible = list.slice(0, browserState.pageSize);
+        const cards = visible.map(q => {
+          const isBm = state.bookmarks.includes(q.id);
+          return `
+            <div class="p-4 sm:p-5 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 shadow-sm">
+              <div class="flex items-center justify-between gap-2 mb-2">
+                <div class="flex items-center gap-2">
+                  <span class="px-2 py-0.5 rounded-md bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Câu #${q.id}</span>
+                  <span class="text-xs text-slate-500">${TOPICS[q.topic].short}</span>
+                </div>
+                <button onclick="toggleBookmark(${q.id})" class="text-xs font-semibold ${isBm ? 'text-amber-500' : 'text-slate-400 hover:text-slate-600'}">${isBm ? '★ Đã lưu' : '☆ Lưu'}</button>
+              </div>
+              <div class="text-sm sm:text-base font-bold text-slate-900 dark:text-white mb-3">${highlightText(q.q, browserState.query)}</div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-3">
+                ${q.opts.map((opt, idx) => {
+                  const isCorrect = browserState.showAnswers && idx === q.ans;
+                  return `<div class="px-3 py-2 rounded-xl text-xs sm:text-sm border ${isCorrect ? 'bg-emerald-50 dark:bg-emerald-950/50 border-emerald-400 font-semibold text-emerald-900 dark:text-emerald-200' : 'bg-slate-50 dark:bg-slate-800/60 border-slate-200/70 dark:border-slate-700/60 text-slate-700 dark:text-slate-300'}"><span class="font-bold mr-1">${LETTERS[idx]}.</span> ${highlightText(opt, browserState.query)}</div>`;
+                }).join('')}
+              </div>
+              ${browserState.showAnswers ? `<div class="text-xs text-slate-600 dark:text-slate-300 bg-slate-50 dark:bg-slate-800/80 p-3 rounded-xl"><strong>Giải thích:</strong> ${highlightText(q.rat, browserState.query)}</div>` : ''}
+            </div>
+          `;
+        }).join('');
+
+        area.innerHTML = `
+          <div class="text-xs font-medium text-slate-500 mb-3">Hiển thị ${visible.length} / ${list.length} câu hỏi</div>
+          <div class="space-y-3">${cards}</div>
+          ${list.length > browserState.pageSize ? `
+            <div class="text-center mt-5">
+              <button onclick="browserState.pageSize+=30; renderBrowserResultsOnly()" class="px-5 py-2.5 rounded-xl bg-white dark:bg-slate-900 border border-slate-300 dark:border-slate-700 hover:border-indigo-500 text-sm font-semibold shadow-sm">Tải thêm câu hỏi (${list.length - visible.length} câu còn lại)</button>
+            </div>
+          ` : ''}
+        `;
+      } else {
+        // 3D FLASHCARD VIEW
+        const deck = browserState.fcOrder.length ? browserState.fcOrder : list;
+        const q = deck[browserState.fcIdx] || deck[0];
+        const isMastered = state.mastered.includes(q.id);
+        const isBm = state.bookmarks.includes(q.id);
+
+        area.innerHTML = `
+          <div class="max-w-2xl mx-auto space-y-5">
+            <div class="flex items-center justify-between text-xs font-semibold text-slate-500">
+              <span>Thẻ ${browserState.fcIdx + 1} / ${deck.length}</span>
+              <span>Nhấn vào thẻ hoặc phím <kbd class="px-1.5 py-0.5 bg-slate-200 dark:bg-slate-800 rounded">Space</kbd> để lật</span>
+            </div>
+
+            <div class="perspective-1000 cursor-pointer" onclick="flipFlashcard()">
+              <div id="fc-inner" class="flip-card-inner min-h-[340px] ${browserState.fcFlipped ? 'is-flipped' : ''}">
+                <!-- FRONT -->
+                <div class="flip-face absolute inset-0 rounded-3xl bg-white dark:bg-slate-900 border-2 border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-md flex flex-col justify-between">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Câu #${q.id} • ${q.topic}</span>
+                    <span class="text-xs font-semibold text-slate-400">MẶT TRƯỚC</span>
+                  </div>
+                  <div class="my-4">
+                    <h3 class="text-base sm:text-lg font-bold text-slate-900 dark:text-white leading-relaxed mb-4">${escapeHtml(q.q)}</h3>
+                    <div class="space-y-1.5 text-xs sm:text-sm text-slate-600 dark:text-slate-300">
+                      ${q.opts.map((o, i) => `<div><strong>${LETTERS[i]}.</strong> ${escapeHtml(o)}</div>`).join('')}
+                    </div>
+                  </div>
+                  <div class="text-center text-xs text-indigo-600 dark:text-indigo-400 font-semibold">Chạm để xem đáp án ↻</div>
+                </div>
+
+                <!-- BACK -->
+                <div class="flip-face flip-back absolute inset-0 rounded-3xl bg-gradient-to-br from-indigo-50 to-white dark:from-slate-900 dark:to-indigo-950/60 border-2 border-indigo-400 dark:border-indigo-600 p-6 sm:p-8 shadow-md flex flex-col justify-between">
+                  <div class="flex items-center justify-between">
+                    <span class="px-2.5 py-1 rounded-lg bg-emerald-100 dark:bg-emerald-950 text-emerald-700 dark:text-emerald-300 text-xs font-bold">Đáp án đúng: ${LETTERS[q.ans]}</span>
+                    <span class="text-xs font-semibold text-indigo-500">MẶT SAU</span>
+                  </div>
+                  <div class="my-4 space-y-4">
+                    <div class="p-4 rounded-2xl bg-emerald-50 dark:bg-emerald-950/50 border border-emerald-300 dark:border-emerald-800 text-sm sm:text-base font-bold text-emerald-900 dark:text-emerald-200">
+                      ${LETTERS[q.ans]}. ${escapeHtml(q.opts[q.ans])}
+                    </div>
+                    <div class="text-sm text-slate-700 dark:text-slate-300 leading-relaxed">
+                      <strong>Giải thích:</strong> ${escapeHtml(q.rat)}
+                    </div>
+                  </div>
+                  <div class="text-center text-xs text-slate-400">Chạm để lật lại câu hỏi ↻</div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Flashcard Controls -->
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div class="flex gap-2">
+                <button onclick="navFlashcard(-1)" ${browserState.fcIdx===0?'disabled':''} class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 disabled:opacity-40 text-sm font-semibold">← Trước</button>
+                <button onclick="navFlashcard(1)" ${browserState.fcIdx>=deck.length-1?'disabled':''} class="px-4 py-2 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-700 disabled:opacity-40 text-sm font-semibold">Tiếp →</button>
+              </div>
+              <div class="flex gap-2">
+                <button onclick="toggleBookmark(${q.id})" class="px-3 py-2 rounded-xl border text-xs font-semibold ${isBm ? 'bg-amber-50 dark:bg-amber-950 border-amber-400 text-amber-600' : 'border-slate-200 dark:border-slate-700'}">${isBm ? '★ Đã lưu' : '☆ Lưu'}</button>
+                <button onclick="markFlashcard(${q.id}, false)" class="px-3.5 py-2 rounded-xl bg-rose-100 dark:bg-rose-950/60 text-rose-700 dark:text-rose-300 text-xs font-bold">Cần ôn lại</button>
+                <button onclick="markFlashcard(${q.id}, true)" class="px-3.5 py-2 rounded-xl bg-emerald-600 text-white text-xs font-bold">${isMastered ? '✓ Đã thuộc' : 'Đã thuộc'}</button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+    }
+
+    function flipFlashcard() {
+      browserState.fcFlipped = !browserState.fcFlipped;
+      const el = document.getElementById('fc-inner');
+      if (el) el.classList.toggle('is-flipped', browserState.fcFlipped);
+    }
+
+    function navFlashcard(delta) {
+      const deck = browserState.fcOrder;
+      const next = browserState.fcIdx + delta;
+      if (next >= 0 && next < deck.length) {
+        browserState.fcIdx = next;
+        browserState.fcFlipped = false;
+        renderBrowserResultsOnly();
+      }
+    }
+
+    function markFlashcard(qId, mastered) {
+      if (mastered) {
+        if (!state.mastered.includes(qId)) state.mastered.push(qId);
+        state.missed = state.missed.filter(id => id !== qId);
+        showToast(`Đã đánh dấu thuộc Câu #${qId}`, 'success');
+      } else {
+        if (!state.missed.includes(qId)) state.missed.push(qId);
+        state.mastered = state.mastered.filter(id => id !== qId);
+        showToast(`Đã thêm Câu #${qId} vào mục cần ôn`, 'warn');
+      }
+      saveState();
+      if (browserState.fcIdx < browserState.fcOrder.length - 1) navFlashcard(1);
+      else renderBrowserResultsOnly();
+    }
+
+    // =========================================================================
+    // 9. VIEW 5: ESSAY WORKSPACE (TỰ LUẬN)
+    // =========================================================================
+    let activeEssayId = ESSAYS[0].id;
+
+    function getEssayData(id) {
+      if (!state.essays[id]) state.essays[id] = { text: '', checks: {} };
+      return state.essays[id];
+    }
+
+    function saveEssayText(id, val) {
+      getEssayData(id).text = val;
+      saveState();
+      const words = val.trim() ? val.trim().split(/\s+/).length : 0;
+      const wc = document.getElementById('essay-word-count');
+      if (wc) wc.textContent = `${words} từ • Đã tự động lưu`;
+    }
+
+    function toggleRubricCheck(essayId, rId, checked) {
+      getEssayData(essayId).checks[rId] = checked;
+      saveState();
+      renderEssay();
+    }
+
+    function renderEssay() {
+      const essay = ESSAYS.find(e => e.id === activeEssayId) || ESSAYS[0];
+      const data = getEssayData(essay.id);
+      const words = data.text.trim() ? data.text.trim().split(/\s+/).length : 0;
+      const selfScore = essay.rubric.reduce((sum, r) => sum + (data.checks[r.id] ? r.pts : 0), 0);
+
+      document.getElementById('view-essay').innerHTML = `
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+          <!-- Prompt Selector -->
+          <div class="lg:col-span-4 space-y-2.5">
+            <h2 class="text-base font-bold px-1 mb-2">4 Đề Tự Luận Trọng Tâm</h2>
+            ${ESSAYS.map(e => `
+              <button onclick="activeEssayId='${e.id}'; renderEssay()" class="w-full text-left p-4 rounded-2xl border transition-all ${
+                e.id === essay.id
+                  ? 'bg-indigo-600 text-white border-indigo-600 shadow-md'
+                  : 'bg-white dark:bg-slate-900 border-slate-200 dark:border-slate-800 hover:border-indigo-400'
+              }">
+                <div class="text-sm font-bold leading-snug">${e.title}</div>
+              </button>
+            `).join('')}
+          </div>
+
+          <!-- Workspace -->
+          <div class="lg:col-span-8 space-y-5">
+            <div class="rounded-3xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 p-5 sm:p-7 shadow-sm space-y-4">
+              <span class="px-2.5 py-1 rounded-lg bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-xs font-bold">Đề bài tự luận</span>
+              <h3 class="text-base sm:text-lg font-bold leading-relaxed">${essay.prompt}</h3>
+
+              <div>
+                <div class="flex justify-between items-center mb-1.5">
+                  <label class="text-xs font-semibold text-slate-500">Bản nháp bài làm của bạn</label>
+                  <span id="essay-word-count" class="text-xs text-emerald-600 dark:text-emerald-400 font-medium">${words} từ • Đã tự động lưu</span>
+                </div>
+                <textarea rows="8" oninput="saveEssayText('${essay.id}', this.value)" placeholder="Nhập dàn ý hoặc bài viết hoàn chỉnh của bạn tại đây..." class="w-full p-4 rounded-2xl bg-slate-50 dark:bg-slate-800/80 border border-slate-200 dark:border-slate-700 text-sm leading-relaxed focus:ring-2 focus:ring-indigo-500 focus:outline-none">${escapeHtml(data.text)}</textarea>
+              </div>
+
+              <!-- Collapsible Model Outline -->
+              <details class="rounded-2xl bg-slate-50 dark:bg-slate-800/60 border border-slate-200 dark:border-slate-700 p-4">
+                <summary class="text-sm font-bold cursor-pointer text-indigo-600 dark:text-indigo-400 select-none">📖 Xem Dàn ý đáp án chuẩn (Model Outline)</summary>
+                <ul class="mt-3 space-y-2 text-sm text-slate-700 dark:text-slate-300 list-disc pl-5 leading-relaxed">
+                  ${essay.outline.map(o => `<li>${o}</li>`).join('')}
+                </ul>
+              </details>
+
+              <!-- Interactive Rubric -->
+              <div class="rounded-2xl border border-slate-200 dark:border-slate-800 p-4 space-y-3">
+                <div class="flex items-center justify-between">
+                  <h4 class="text-sm font-bold">Thang điểm chấm tự đánh giá</h4>
+                  <span class="px-3 py-1 rounded-xl bg-indigo-100 dark:bg-indigo-950 text-indigo-700 dark:text-indigo-300 text-sm font-extrabold">${selfScore.toFixed(1)} / 10.0 điểm</span>
+                </div>
+                <div class="space-y-2">
+                  ${essay.rubric.map(r => `
+                    <label class="flex items-start justify-between gap-3 p-2.5 rounded-xl hover:bg-slate-50 dark:hover:bg-slate-800/60 cursor-pointer text-sm">
+                      <span class="flex items-start gap-2.5">
+                        <input type="checkbox" ${data.checks[r.id]?'checked':''} onchange="toggleRubricCheck('${essay.id}', '${r.id}', this.checked)" class="mt-1 rounded text-indigo-600" />
+                        <span class="text-slate-700 dark:text-slate-300">${r.label}</span>
+                      </span>
+                      <span class="flex-shrink-0 text-xs font-bold text-indigo-600 dark:text-indigo-400">+${r.pts.toFixed(1)}đ</span>
+                    </label>
+                  `).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    // =========================================================================
+    // 10. GLOBAL KEYBOARD SHORTCUTS
+    // =========================================================================
+    document.addEventListener('keydown', (e) => {
+      const tag = document.activeElement?.tagName;
+      const isTyping = tag === 'INPUT' || tag === 'TEXTAREA' || tag === 'SELECT';
+
+      if (e.key === 'Escape') {
+        closeModal();
+        if (isTyping) document.activeElement.blur();
+        return;
+      }
+      if (isTyping) return;
+
+      if (e.key === '/') {
+        e.preventDefault();
+        focusQuickSearch();
+        return;
+      }
+      if (e.key === '?') {
+        e.preventDefault();
+        openShortcutsModal();
+        return;
+      }
+
+      const keyUpper = e.key.toUpperCase();
+      const optMap = { A: 0, B: 1, C: 2, D: 3, '1': 0, '2': 1, '3': 2, '4': 3 };
+
+      if (activeTab === 'practice') {
+        if (optMap[keyUpper] !== undefined) { e.preventDefault(); selectPracticeOption(optMap[keyUpper]); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); navPractice(-1); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); navPractice(1); }
+        else if (keyUpper === 'B' && practiceDeck[practiceIdx]) { e.preventDefault(); toggleBookmark(practiceDeck[practiceIdx].id); }
+      } else if (activeTab === 'exam' && examSession && !examSession.submitted) {
+        if (optMap[keyUpper] !== undefined) { e.preventDefault(); selectExamOption(optMap[keyUpper]); }
+        else if (e.key === 'ArrowLeft' && examSession.currentIdx > 0) { e.preventDefault(); examSession.currentIdx--; renderExam(); }
+        else if (e.key === 'ArrowRight' && examSession.currentIdx < examSession.questions.length - 1) { e.preventDefault(); examSession.currentIdx++; renderExam(); }
+      } else if (activeTab === 'browser' && browserState.viewMode === 'FLASHCARD') {
+        if (e.key === ' ') { e.preventDefault(); flipFlashcard(); }
+        else if (e.key === 'ArrowLeft') { e.preventDefault(); navFlashcard(-1); }
+        else if (e.key === 'ArrowRight') { e.preventDefault(); navFlashcard(1); }
+        else if (keyUpper === 'B' && browserState.fcOrder[browserState.fcIdx]) { e.preventDefault(); toggleBookmark(browserState.fcOrder[browserState.fcIdx].id); }
+      }
+    });
+
+    // =========================================================================
+    // 11. INITIALIZE APP
+    // =========================================================================
+    buildPracticeDeck();
+    switchTab('dashboard');
+  </script>
+</body>
+</html>
